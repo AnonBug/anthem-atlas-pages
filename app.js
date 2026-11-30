@@ -37,7 +37,7 @@ function renderGrid() {
     <div class="card-top"><span class="country-flag" aria-hidden="true">${country.flag}</span><div class="card-country">${h(country.country)}<span>${h(country.english)}</span></div><span class="card-region">${country.region}</span></div>
     <button class="card-title" data-country="${country.id}" aria-label="阅读${h(country.country)}《${h(country.title)}》的故事"><h3>${h(country.title)}</h3></button>
     <p class="card-original" title="${h(country.originalTitle)}">${h(country.originalTitle)}</p><p class="card-summary">${h(country.summary)}</p>
-    <div class="card-bottom"><span class="card-year">${h(cardDates[country.id] || country.adopted)}</span><div class="card-actions"><button class="bookmark" data-favorite="${country.id}" aria-label="${favorites.has(country.id) ? '取消收藏' : '收藏'}${h(country.country)}国歌" aria-pressed="${favorites.has(country.id)}">${favorites.has(country.id) ? '♥' : '♡'}</button><button class="card-play" data-play="${country.id}" aria-label="聆听${h(country.country)}国歌">${playIcon}</button></div></div>
+    <div class="card-bottom"><span class="card-year">${h(country.cardDate || cardDates[country.id] || country.adopted)}</span><div class="card-actions"><button class="bookmark" data-favorite="${country.id}" aria-label="${favorites.has(country.id) ? '取消收藏' : '收藏'}${h(country.country)}国歌" aria-pressed="${favorites.has(country.id)}">${favorites.has(country.id) ? '♥' : '♡'}</button><button class="card-play" data-play="${country.id}" aria-label="聆听${h(country.country)}国歌">${playIcon}</button></div></div>
   </article>`).join('');
   $('#country-grid').setAttribute('aria-busy', 'false');
   $('#empty-state').hidden = countries.length > 0;
@@ -62,7 +62,7 @@ function openCountry(id, play = false) {
     </div><aside class="listen-panel" aria-label="国歌聆听"><p class="listen-label">PRESS PLAY, MEET THE WORLD</p><div class="mini-record" aria-hidden="true"><div class="mini-record-center">${country.flag}</div></div><p class="listen-country">${h(country.country)}</p><p class="listen-title">${h(recording?.title || country.title)}</p>
     ${recording ? `<audio class="audio-element" controls preload="none" aria-label="${h(country.title)}录音" src="${h(recording.url)}"></audio><p id="audio-status" class="audio-note" hidden></p>` : '<p class="audio-note">前往录音来源页，聆听这段旋律。</p>'}
     <a class="listen-external" href="${h(country.listenUrl)}" target="_blank" rel="noopener noreferrer">${recording ? '在来源页聆听' : '聆听国歌'} ↗</a>
-    ${recording ? `<p class="audio-credit">${h(recording.credit)}<br>${h(recording.license)}<br><a href="${h(recording.source)}" target="_blank" rel="noopener noreferrer">录音来源与使用说明 ↗</a></p>` : '<p class="audio-credit">外部录音的版本、可用性与使用说明<br>以来源网站为准。</p>'}
+    ${recording ? `<p class="audio-credit">${h(recording.credit)}<br>${h(recording.license)}${recording.licenseUrl ? `<br><a href="${h(recording.licenseUrl)}" target="_blank" rel="noopener noreferrer">查看许可条款 ↗</a>` : ''}<br><a href="${h(recording.source)}" target="_blank" rel="noopener noreferrer">录音来源与使用说明 ↗</a></p>` : '<p class="audio-credit">外部录音的版本、可用性与使用说明<br>以来源网站为准。</p>'}
     <button class="dialog-favorite" data-favorite="${id}" aria-pressed="${favorites.has(id)}">${favorites.has(id) ? '♥ 已加入我的收藏' : '♡ 收藏这段旋律'}</button><button class="random-in-dialog" data-random>再偶遇一个国家 ↗</button></aside></div>`;
   const dialog = $('#country-dialog');
   if (!dialog.open) dialog.showModal();

@@ -115,6 +115,329 @@
     "listenUrl": "https://www.youtube.com/watch?v=6H6XfegHwVI"
   },
   {
+    "id": "ru",
+    "country": "俄罗斯",
+    "english": "Russia",
+    "region": "欧洲",
+    "flag": "🇷🇺",
+    "title": "俄罗斯联邦国歌",
+    "originalTitle": "Государственный гимн Российской Федерации",
+    "aliases": [
+      "俄罗斯国歌",
+      "Russian anthem"
+    ],
+    "adopted": "2000 年采用现行曲调与新歌词",
+    "year": 2000,
+    "cardDate": "2000 · 现行版本",
+    "composer": "亚历山大·亚历山德罗夫",
+    "lyricist": "谢尔盖·米哈尔科夫（现行歌词）",
+    "language": "俄语",
+    "theme": "历史的回声",
+    "summary": "熟悉的旋律跨越了不同的国家阶段。2000 年，俄罗斯重新采用苏联国歌的曲调，配上新写的歌词，形成今天的版本。",
+    "storyTitle": "一段旧旋律，一份新歌词",
+    "story": [
+      "亚历山德罗夫的旋律从 1944 年起用于苏联国歌。俄罗斯在 1990 年改用格林卡的《爱国歌》，这首没有正式歌词的作品也伴随国家走过苏联解体后的最初岁月。国歌的变化，与国家象征的重新选择紧密相连。",
+      "2000 年底，俄罗斯再次采用亚历山德罗夫的曲调，由曾参与苏联国歌词创作的米哈尔科夫重新填词。新版本于 12 月 30 日在克里姆林宫正式演出。今天的俄罗斯国歌与苏联国歌共享旋律，但歌词及所代表的国家已经不同。"
+    ],
+    "timeline": [
+      {
+        "year": "1944",
+        "event": "亚历山德罗夫的旋律用于苏联国歌"
+      },
+      {
+        "year": "1990",
+        "event": "俄罗斯改用格林卡的《爱国歌》"
+      },
+      {
+        "year": "2000",
+        "event": "采用旧曲调与米哈尔科夫新歌词，形成现行国歌"
+      }
+    ],
+    "sources": [
+      {
+        "title": "俄罗斯驻哈萨克斯坦使馆 · 国家象征与国歌",
+        "url": "https://rfembassy.kz/eng/lm/rossiiskaya_federaciya/gos_simvoly/?cid=0&rid=198"
+      },
+      {
+        "title": "维基百科 · 俄罗斯国歌的历史与版本",
+        "url": "https://en.wikipedia.org/wiki/National_anthem_of_Russia"
+      }
+    ],
+    "listenUrl": "https://commons.wikimedia.org/wiki/File:Russian_Anthem_chorus.ogg",
+    "audio": {
+      "url": "assets/audio/ru.mp3",
+      "title": "俄罗斯总统乐团与克里姆林宫合唱团 · 合唱版",
+      "credit": "Kremlin.ru；Presidential Orchestra / Moscow Kremlin Choir",
+      "license": "CC BY 4.0；原录音转码为 MP3",
+      "source": "https://commons.wikimedia.org/wiki/File:Russian_Anthem_chorus.ogg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "vn",
+    "country": "越南",
+    "english": "Vietnam",
+    "region": "亚洲",
+    "flag": "🇻🇳",
+    "title": "进军歌",
+    "originalTitle": "Tiến quân ca",
+    "aliases": [
+      "Tien Quan Ca"
+    ],
+    "adopted": "1945 年选为国歌；1976 年统一后继续采用",
+    "year": 1945,
+    "cardDate": "1945 · 选为国歌",
+    "composer": "文高（Văn Cao）",
+    "lyricist": "文高（Văn Cao）",
+    "language": "越南语",
+    "theme": "觉醒与独立",
+    "summary": "1944 年，一首为独立运动写下的进行曲从报纸传到街头。它见证国家成立，也在统一后继续作为越南国歌响起。",
+    "storyTitle": "从报纸的石印版走向广场",
+    "story": [
+      "文高在 1944 年参与越盟活动期间创作《进军歌》。据越南驻美使馆收录的作曲家回忆，他曾亲手把曲谱写在《独立报》的石印版上；不久，在街头听到有人用曼陀林练习这首歌。旋律的传播，让纸上的创作变成公共的声音。",
+      "1945 年，歌曲被选作国歌，并在革命集会中广为传唱。1976 年，统一后的国会决议继续使用《进军歌》。它的历史因此连接着两个国家发展的节点：独立运动中的诞生，以及统一之后的延续。"
+    ],
+    "timeline": [
+      {
+        "year": "1944",
+        "event": "文高创作《进军歌》，曲谱登上《独立报》"
+      },
+      {
+        "year": "1945",
+        "event": "歌曲被选为国歌，在革命集会中传唱"
+      },
+      {
+        "year": "1976",
+        "event": "统一后的国会决议继续采用《进军歌》"
+      }
+    ],
+    "sources": [
+      {
+        "title": "越南驻美大使馆 · 国歌与文高的创作回忆",
+        "url": "https://vietnamembassy-usa.org/node/60"
+      },
+      {
+        "title": "越南国家档案机构 · 国旗、国歌的档案记录",
+        "url": "https://luutru.gov.vn/cong-bo-gioi-thieu-tai-lieu/quoc-ky-quoc-ca-viet-nam-qua-tai-lieu-luu-tru.htm"
+      }
+    ],
+    "listenUrl": "https://commons.wikimedia.org/wiki/File:TienQuanCa_PAVN_records.ogg"
+  },
+  {
+    "id": "gh",
+    "country": "加纳",
+    "english": "Ghana",
+    "region": "非洲",
+    "flag": "🇬🇭",
+    "title": "天佑我们的祖国加纳",
+    "originalTitle": "God Bless Our Homeland Ghana",
+    "adopted": "1957 年独立时采用曲调；现行歌词于 1970 年代沿用",
+    "year": 1957,
+    "cardDate": "1957 · 独立时采用",
+    "composer": "菲利普·格贝霍（Philip Gbeho）",
+    "lyricist": "现行歌词通常归于迈克尔·夸梅·格博尔佐（Michael Kwame Gbordzoe）",
+    "language": "英语",
+    "theme": "觉醒与独立",
+    "summary": "独立时选定的曲调，后来配上新的文字。加纳国歌的经历提醒我们：同一段旋律，可以记录不同时期的国家愿望。",
+    "storyTitle": "留下旋律，重新写下愿望",
+    "story": [
+      "1957 年，加纳独立，菲利普·格贝霍创作的旋律成为国歌。早期歌词经历过修改，今天熟悉的开头并不是独立之初唯一唱过的版本。国歌的历史因此既包括建国时的音乐，也包括后来对文字的重新选择。",
+      "现行歌词自 1970 年代起沿用，通常归于曾参加征词比赛的迈克尔·夸梅·格博尔佐；公开报道也记载了他争取正式署名的经历。歌曲把自由、诚实、团结和为国家服务联系起来，本条目将曲调的采用与歌词的沿革分开说明。"
+    ],
+    "timeline": [
+      {
+        "year": "1957",
+        "event": "加纳独立，采用格贝霍创作的国歌曲调"
+      },
+      {
+        "year": "1960 年代",
+        "event": "歌词在独立后的政治变迁中经历更替"
+      },
+      {
+        "year": "1970 年代",
+        "event": "现行《天佑我们的祖国加纳》歌词开始沿用"
+      }
+    ],
+    "sources": [
+      {
+        "title": "加纳驻英国高级专员公署 · 国歌与誓词",
+        "url": "https://london.mfa.gov.gh/ghana/national-anthem-and-pledge?lang=en"
+      },
+      {
+        "title": "维基百科 · 加纳国歌的版本与署名沿革",
+        "url": "https://en.wikipedia.org/wiki/God_Bless_Our_Homeland_Ghana"
+      },
+      {
+        "title": "Modern Ghana · 现行歌词作者的署名诉求（2009）",
+        "url": "https://www.modernghana.com/news/209649/scientist-claims-ghanas-national-anthem.html"
+      }
+    ],
+    "listenUrl": "https://commons.wikimedia.org/wiki/File:National_Anthem_of_Ghana.ogg",
+    "audio": {
+      "url": "assets/audio/gh.mp3",
+      "title": "美国海军乐队 · 器乐版",
+      "credit": "United States Navy Band · Wikimedia Commons",
+      "license": "公有领域（美国联邦政府录音；Commons 标注）",
+      "source": "https://commons.wikimedia.org/wiki/File:National_Anthem_of_Ghana.ogg"
+    }
+  },
+  {
+    "id": "cu",
+    "country": "古巴",
+    "english": "Cuba",
+    "region": "北美洲",
+    "flag": "🇨🇺",
+    "title": "巴亚莫之歌",
+    "originalTitle": "Himno de Bayamo · La Bayamesa",
+    "adopted": "1868 年在独立战争中传唱；1902 年成为共和国国歌",
+    "year": 1902,
+    "cardDate": "1902 · 成为国歌",
+    "composer": "佩德罗·菲格雷多；安东尼奥·罗德里格斯·费雷尔后作引子与编配",
+    "lyricist": "佩德罗·“佩鲁乔”·菲格雷多（Pedro “Perucho” Figueredo）",
+    "language": "西班牙语",
+    "theme": "觉醒与独立",
+    "summary": "它以巴亚莫这座城市命名，诞生于古巴独立斗争。战歌走进国家仪式，也把 1868 年的城市记忆留在旋律里。",
+    "storyTitle": "一座城市，把歌声交给一个国家",
+    "story": [
+      "1867 年，参与独立运动的菲格雷多在巴亚莫写下这支进行曲。1868 年，作品经配器后演奏；同年 10 月 20 日，独立军夺取巴亚莫后，人们唱起了它。国歌的名字始终保留着这座城市。",
+      "从战时歌曲到共和国国歌，旋律经历了整理与编配，罗德里格斯·费雷尔为它贡献了引子。1902 年共和国成立时，《巴亚莫之歌》成为国歌，1959 年革命后仍被保留；它连接着古巴不同阶段的历史。"
+    ],
+    "timeline": [
+      {
+        "year": "1867",
+        "event": "菲格雷多在巴亚莫创作曲调"
+      },
+      {
+        "year": "1868",
+        "event": "10 月 20 日，歌曲在独立军夺取巴亚莫后传唱"
+      },
+      {
+        "year": "1902",
+        "event": "共和国成立，采用《巴亚莫之歌》为国歌"
+      }
+    ],
+    "sources": [
+      {
+        "title": "古巴 EcuRed 百科 · 巴亚莫之歌的形成",
+        "url": "https://www.ecured.cu/Himno_de_Bayamo"
+      },
+      {
+        "title": "维基百科 · 巴亚莫之歌与后来的编配",
+        "url": "https://en.wikipedia.org/wiki/La_Bayamesa"
+      }
+    ],
+    "listenUrl": "https://commons.wikimedia.org/wiki/File:Cuban_national_anthem_(abridged_version),_performed_by_the_U.S._Navy_Band.oga"
+  },
+  {
+    "id": "pe",
+    "country": "秘鲁",
+    "english": "Peru",
+    "region": "南美洲",
+    "flag": "🇵🇪",
+    "title": "秘鲁国歌",
+    "originalTitle": "Himno Nacional del Perú · Marcha Nacional del Perú",
+    "adopted": "1821 年独立时期采用；1913 年以法律确认词曲",
+    "year": 1821,
+    "cardDate": "1821 · 独立之声",
+    "composer": "何塞·贝尔纳多·阿尔塞多",
+    "lyricist": "何塞·德·拉托雷·乌加特（原作）",
+    "language": "西班牙语",
+    "theme": "觉醒与独立",
+    "summary": "独立宣告之后，秘鲁通过征选寻找自己的国家之声。词曲在 1821 年相遇，后来又经历编配、歌词争议与法律确认。",
+    "storyTitle": "独立年代的一场国歌征选",
+    "story": [
+      "1821 年宣告独立后，圣马丁推动征选国家进行曲。阿尔塞多的旋律与德·拉托雷·乌加特的诗作脱颖而出，由女高音罗莎·梅里诺在利马演唱。它把新共和国对自由的期望带入剧院，也带入公共生活。",
+      "歌曲流传后出现了不同编配和歌词版本。1913 年法律确认国歌词曲，2005 年宪法法院又恢复了一段被遗漏的原作歌词。秘鲁国家图书馆收藏的各时期乐谱，正显示出熟悉的国歌如何在演唱、整理与保存中延续。"
+    ],
+    "timeline": [
+      {
+        "year": "1821",
+        "event": "独立后举行国歌征选，阿尔塞多与乌加特的作品被采用"
+      },
+      {
+        "year": "1913",
+        "event": "第 1801 号法律确认国歌的词曲"
+      },
+      {
+        "year": "2005",
+        "event": "宪法法院要求恢复遗漏的原作歌词段落"
+      }
+    ],
+    "sources": [
+      {
+        "title": "秘鲁国会 · 国歌曲词与第 1801 号法律的历史",
+        "url": "https://www3.congreso.gob.pe/himnonacional/"
+      },
+      {
+        "title": "秘鲁国家图书馆 · 国歌与爱国歌曲乐谱收藏",
+        "url": "https://memoriaperu.bnp.gob.pe/micrositio/himnos"
+      },
+      {
+        "title": "秘鲁官方旅游局 · 国歌的创作与首演",
+        "url": "https://www.peru.travel/es/inspirate/conoce-la-historia-de-la-creacion-del-himno-nacional-del-peru"
+      }
+    ],
+    "listenUrl": "https://commons.wikimedia.org/wiki/File:United_States_Navy_Band_-_Marcha_Nacional_del_Per%C3%BA.ogg",
+    "audio": {
+      "url": "assets/audio/pe.mp3",
+      "title": "美国海军乐队 · 器乐版",
+      "credit": "United States Navy Band / Wikimedia Commons",
+      "license": "公有领域（美国海军公务录音；Commons 标注）",
+      "source": "https://commons.wikimedia.org/wiki/File:United_States_Navy_Band_-_Marcha_Nacional_del_Per%C3%BA.ogg"
+    }
+  },
+  {
+    "id": "fj",
+    "country": "斐济",
+    "english": "Fiji",
+    "region": "大洋洲",
+    "flag": "🇫🇯",
+    "title": "天佑斐济",
+    "originalTitle": "God Bless Fiji · Meda Dau Doka",
+    "adopted": "1970 年独立时采用",
+    "year": 1970,
+    "cardDate": "1970 · 独立时采用",
+    "composer": "查尔斯·奥斯汀·迈尔斯原曲；Viliame Bale 编配",
+    "lyricist": "迈克尔·弗朗西斯·亚历山大·普雷斯科特",
+    "language": "英语、斐济语；另有斐济印地语版本",
+    "theme": "共同的家园",
+    "summary": "一首 1911 年赞美诗的曲调，在太平洋岛国获得新的文字与意义。英语和斐济语版本并非逐句对应，却共享同一段旋律。",
+    "storyTitle": "同一旋律中的多种语言",
+    "story": [
+      "《天佑斐济》的曲调源自查尔斯·奥斯汀·迈尔斯 1911 年的赞美诗《Dwelling in Beulah Land》。普雷斯科特写下新歌词，斐济警察乐队音乐负责人 Viliame Bale 参与编配。1970 年独立时，这段熟悉的旋律成为斐济国歌。",
+      "英语版与斐济语版并非彼此的逐句翻译，文字侧重点有所不同。斐济外交部公开的国歌资料还列有斐济印地语版本。几种语言并置，让人看到这个群岛国家的多元背景，以及人们借音乐表达共同归属的方式。"
+    ],
+    "timeline": [
+      {
+        "year": "1911",
+        "event": "迈尔斯写成后来用作国歌基础的赞美诗曲调"
+      },
+      {
+        "year": "1970",
+        "event": "《天佑斐济》随国家独立成为国歌"
+      },
+      {
+        "year": "多语版本",
+        "event": "外交部公开资料并列英语、斐济语与斐济印地语文本"
+      }
+    ],
+    "sources": [
+      {
+        "title": "斐济外交部 · 国歌的三种语言版本",
+        "url": "https://www.foreignaffairs.gov.fj/wp-content/uploads/2024/07/NATIONAL-ANTHEM-OF-THE-REPUBLIC-OF-FIJI.pdf"
+      },
+      {
+        "title": "斐济时报 · Let our voices ring with pride",
+        "url": "https://www.fijitimes.com.fj/let-our-voices-ring-with-pride/"
+      },
+      {
+        "title": "斐济时报 · 国歌与国家认同",
+        "url": "https://www.fijitimes.com.fj/our-national-anthem-and-identity/"
+      }
+    ],
+    "listenUrl": "https://commons.wikimedia.org/wiki/File:Fiji_National_Anthem.ogg"
+  },
+  {
     "id": "fr",
     "country": "法国",
     "english": "France",
@@ -317,6 +640,488 @@
       "remoteUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/United_States_Navy_Band_-_God_Save_the_Queen.oga"
     },
     "yearNote": "仅用于排序；19 世纪初形成惯例，没有单一法定采用年。"
+  },
+  {
+    "id": "th",
+    "country": "泰国",
+    "english": "Thailand",
+    "region": "亚洲",
+    "flag": "🇹🇭",
+    "title": "泰国国歌",
+    "originalTitle": "เพลงชาติไทย · Phleng Chat Thai",
+    "adopted": "1932 年形成旋律；1939 年确定现行歌词",
+    "year": 1939,
+    "cardDate": "1939 · 现行词曲",
+    "composer": "帕·珍杜里扬（Phra Chenduriyang）",
+    "lyricist": "銮·沙兰努帕攀（Luang Saranupraphan）",
+    "language": "泰语",
+    "theme": "历史的回声",
+    "summary": "旋律诞生于 1932 年政治变革之际，现行歌词则伴随国名从暹罗改为泰国而来。同一段音乐，留下了国家转变的痕迹。",
+    "storyTitle": "国名改变，歌词也翻开新页",
+    "story": [
+      "1932 年，泰国政治制度发生转变，帕·珍杜里扬创作了新的国歌旋律。此后几年，它曾搭配不同版本的歌词。今天熟悉的音乐，比今天熟悉的文字更早出现，两者并非在同一天定稿。",
+      "1939 年，国名从暹罗改为泰国，政府征集新歌词，銮·沙兰努帕攀的作品获选。同年 12 月 10 日，现行版本正式启用。听这首歌，也可以把词与曲分开理解：一部分来自 1932 年，一部分记录着 1939 年的变化。"
+    ],
+    "timeline": [
+      {
+        "year": "1932",
+        "event": "帕·珍杜里扬创作国歌旋律"
+      },
+      {
+        "year": "1939",
+        "event": "国名改为泰国，征集并选定新歌词"
+      },
+      {
+        "year": "1939.12",
+        "event": "12 月 10 日正式启用现行版本"
+      }
+    ],
+    "sources": [
+      {
+        "title": "泰国政府门户 · 泰国国歌",
+        "url": "https://qa.thailand.go.th/page/anthem"
+      },
+      {
+        "title": "泰国外交部 · More Alike Than We Might Think（国歌章节）",
+        "url": "https://image.mfa.go.th/mfa/0/LkQFxO2KRZ/eBook_More_Alike_Than_We_Might_Think_FINAL.pdf"
+      },
+      {
+        "title": "玛希隆大学音乐档案 · 1932 年国歌旋律的形成",
+        "url": "https://museum.li.mahidol.ac.th/smlibrary-musicrama7/"
+      }
+    ],
+    "listenUrl": "https://commons.wikimedia.org/wiki/File:Thai_National_Anthem_-_US_Navy_Band.ogg"
+  },
+  {
+    "id": "pt",
+    "country": "葡萄牙",
+    "english": "Portugal",
+    "region": "欧洲",
+    "flag": "🇵🇹",
+    "title": "葡萄牙人",
+    "originalTitle": "A Portuguesa",
+    "adopted": "1911 年确立为国歌；1957 年批准官方版本",
+    "year": 1911,
+    "cardDate": "1911 · 正式确立",
+    "composer": "阿尔弗雷多·凯尔（Alfredo Keil）",
+    "lyricist": "恩里克·洛佩斯·德·门东萨",
+    "language": "葡萄牙语",
+    "theme": "觉醒与独立",
+    "summary": "它诞生于 1890 年一场外交危机，随后成为共和运动的歌曲。从被君主政权禁唱，到成为共和国国歌，旋律走过了政体更替。",
+    "storyTitle": "从抗议进行曲到共和国之声",
+    "story": [
+      "1890 年，英国就非洲殖民地争端向葡萄牙发出最后通牒，引发国内抗议。凯尔写下旋律，门东萨为它填词，《葡萄牙人》由此诞生。它在次年的波尔图共和派起义中传播，也因此遭到君主政权禁止。",
+      "1910 年共和国成立后，这首歌重新走向公共仪式。1911 年 6 月，制宪议会正式将其确立为国歌；1957 年又批准官方版本，并据此制定交响乐队及军乐队编配。它的历史既有街头抗议，也有长期的音乐规范过程。"
+    ],
+    "timeline": [
+      {
+        "year": "1890",
+        "event": "凯尔与门东萨创作歌曲，回应英国最后通牒"
+      },
+      {
+        "year": "1911",
+        "event": "制宪议会将《葡萄牙人》确立为国歌"
+      },
+      {
+        "year": "1957",
+        "event": "政府批准官方版本，统一演奏规范"
+      }
+    ],
+    "sources": [
+      {
+        "title": "葡萄牙总统府博物馆 · 国歌的起源",
+        "url": "https://www.museu.presidencia.pt/pt/conhecer/simbolos-nacionais/hino-nacional/"
+      },
+      {
+        "title": "葡萄牙总统府 · 国家象征与官方录音",
+        "url": "https://www.presidencia.pt/en-en/president-of-the-republic/the-presidency/national-symbols/"
+      }
+    ],
+    "listenUrl": "https://commons.wikimedia.org/wiki/File:A_Portuguesa.ogg",
+    "audio": {
+      "url": "assets/audio/pt.mp3",
+      "title": "美国海军乐队 · 器乐版",
+      "credit": "United States Navy Band / Wikimedia Commons",
+      "license": "公有领域（美国海军公务录音；Commons 标注）",
+      "source": "https://commons.wikimedia.org/wiki/File:A_Portuguesa.ogg"
+    }
+  },
+  {
+    "id": "ma",
+    "country": "摩洛哥",
+    "english": "Morocco",
+    "region": "非洲",
+    "flag": "🇲🇦",
+    "title": "摩洛哥国歌",
+    "originalTitle": "النشيد الشريف · Hymne Chérifien",
+    "adopted": "1956 年采用曲调；1970 年采用歌词",
+    "year": 1956,
+    "cardDate": "1956 · 采用曲调",
+    "composer": "莱奥·摩根（Léo Morgan）",
+    "lyricist": "阿里·斯卡利·侯赛尼（Ali Squalli Houssaini）",
+    "language": "阿拉伯语",
+    "theme": "历史的回声",
+    "summary": "先有仪式中的旋律，后有可以合唱的文字。摩洛哥国歌在独立后继续沿用旧曲，并在参加世界杯的年代获得歌词。",
+    "storyTitle": "一段旋律，等来了合唱的声音",
+    "story": [
+      "摩洛哥国歌的旋律出自曾任王室卫队乐队指挥的莱奥·摩根，源于保护国时期。1956 年独立后，摩洛哥沿用这段音乐作为国歌；最初，它主要以没有歌词的器乐形式出现。",
+      "阿里·斯卡利·侯赛尼创作的歌词于 1970 年采用，时间与摩洛哥首次参加足球世界杯相接。国家象征由此多了一种可以共同演唱的形式。2005 年的王室法令又对国旗与国歌作出规范，留下文字和乐谱的正式记录。"
+    ],
+    "timeline": [
+      {
+        "year": "1956",
+        "event": "摩洛哥独立，采用现行国歌曲调"
+      },
+      {
+        "year": "1970",
+        "event": "采用侯赛尼创作的歌词"
+      },
+      {
+        "year": "2005",
+        "event": "王室法令规范国旗与国歌，并附歌词及乐谱"
+      }
+    ],
+    "sources": [
+      {
+        "title": "摩洛哥政府门户 · 国歌与官方录音",
+        "url": "https://maroc.ma/en/node/26"
+      },
+      {
+        "title": "摩洛哥政府公报 · 2005 年国旗与国歌法令",
+        "url": "https://www.sgg.gov.ma/BO/bo_ar/2005/BO_5378_ar.pdf"
+      },
+      {
+        "title": "维基百科 · 摩洛哥国歌的创作沿革",
+        "url": "https://en.wikipedia.org/wiki/Cherifian_Anthem"
+      }
+    ],
+    "listenUrl": "https://commons.wikimedia.org/wiki/File:National_Anthem_of_Morocco.ogg"
+  },
+  {
+    "id": "jm",
+    "country": "牙买加",
+    "english": "Jamaica",
+    "region": "北美洲",
+    "flag": "🇯🇲",
+    "title": "牙买加，我们热爱的家园",
+    "originalTitle": "Jamaica, Land We Love",
+    "adopted": "1962 年 7 月选定；8 月独立后正式使用",
+    "year": 1962,
+    "cardDate": "1962 · 独立时采用",
+    "composer": "罗伯特·莱特伯恩；梅普尔托夫特与克里斯廷·艾莉森·普勒共同编配",
+    "lyricist": "休·舍洛克（Hugh Sherlock）",
+    "language": "英语",
+    "theme": "共同的家园",
+    "summary": "独立前夕的一次征选，汇合了词作者、作曲家与编配者的工作。它以祈愿的方式，唱出新国家对正义与团结的期待。",
+    "storyTitle": "独立前夕，四个人完成一首歌",
+    "story": [
+      "为迎接独立，牙买加在 1961 年启动国歌征选。休·舍洛克的词与罗伯特·莱特伯恩的曲，经过梅普尔托夫特·普勒和妻子克里斯廷·艾莉森的编配，成为最后选中的作品。1962 年 7 月议会选定国歌，8 月 6 日国家独立后正式使用。",
+      "歌曲以祈愿展开，强调智慧、正义、对他人的尊重与关怀。它也是协作创作的例子：牙买加政府后来依据国家档案，特别确认普勒夫妇在作曲与编配中的贡献，提醒人们完整记住一首国歌背后的创作者。"
+    ],
+    "timeline": [
+      {
+        "year": "1961",
+        "event": "启动独立国歌征选"
+      },
+      {
+        "year": "1962 年 7 月",
+        "event": "议会选定《牙买加，我们热爱的家园》"
+      },
+      {
+        "year": "1962 年 8 月",
+        "event": "8 月 6 日独立，国歌在新国家正式使用"
+      }
+    ],
+    "sources": [
+      {
+        "title": "牙买加新闻署 · 确认普勒夫妇对国歌的贡献",
+        "url": "https://jis.gov.jm/speeches/government-to-recognise-contribution-of-mrs-christine-allison-lindo/"
+      },
+      {
+        "title": "牙买加国家图书馆 · 国歌与国家象征",
+        "url": "https://nlj.gov.jm/jamaican-national-symbols/"
+      },
+      {
+        "title": "维基百科 · 牙买加国歌征选历史",
+        "url": "https://en.wikipedia.org/wiki/Jamaica,_Land_We_Love"
+      }
+    ],
+    "listenUrl": "https://commons.wikimedia.org/wiki/File:%22Jamaica,_Land_We_Love%22,_performed_by_the_United_States_Navy_Band.oga"
+  },
+  {
+    "id": "my",
+    "country": "马来西亚",
+    "english": "Malaysia",
+    "region": "亚洲",
+    "flag": "🇲🇾",
+    "title": "我的祖国",
+    "originalTitle": "Negaraku",
+    "aliases": [
+      "我的国家"
+    ],
+    "adopted": "1957 年马来亚独立时采用，马来西亚沿用",
+    "year": 1957,
+    "cardDate": "1957 · 独立时采用",
+    "composer": "取自霹雳州州歌；Alfonso Soliano 等编配",
+    "lyricist": "东姑阿都拉曼领导的特别委员会",
+    "language": "马来语",
+    "theme": "觉醒与独立",
+    "summary": "独立前的征曲没有选出新作，委员会转向熟悉的霹雳州州歌。旧旋律配上新歌词，在 1957 年的升旗仪式中成为共同的声音。",
+    "storyTitle": "一场没有选出新曲的征集",
+    "story": [
+      "为筹备 1957 年独立庆典，马来亚举行国歌征集，但入围的新作没有获得采纳。东姑阿都拉曼领导的委员会于是转而听取各州州歌，最终选择霹雳州州歌的旋律作为基础，让人们熟悉的音乐承担新的意义。",
+      "特别委员会重新拟定歌词，Alfonso Soliano 等音乐工作者完成编配。1957 年 8 月 31 日到来时，英国旗帜降下，马来亚联合邦旗帜升起，《我的祖国》随之奏响。它把州的音乐记忆带进了国家独立的时刻。"
+    ],
+    "timeline": [
+      {
+        "year": "1957.02",
+        "event": "为即将举行的独立典礼开展国歌征集"
+      },
+      {
+        "year": "1957.08",
+        "event": "8 月 5 日选定霹雳州州歌旋律作为基础"
+      },
+      {
+        "year": "1957.08.31",
+        "event": "独立之际首次作为国歌公开奏响"
+      }
+    ],
+    "sources": [
+      {
+        "title": "马来西亚政府门户 · 国歌的选择与首次演奏",
+        "url": "https://www.malaysia.gov.my/en/government/kenali-malaysia/national-anthem"
+      },
+      {
+        "title": "马来西亚新闻局 ·《Negaraku》与 1957 年旋律征选",
+        "url": "https://dbook.penerangan.gov.my/dbook/dmdocuments/lagu_negaraku/files/basic-html/page8.html"
+      },
+      {
+        "title": "马来西亚国家档案馆 · 马来亚联合邦国歌的选定",
+        "url": "https://pustakailmu.arkib.gov.my/index.php/ms/pustaka-ilmu/jendela-sejarah/pemilihan-lagu-kebangsaan-persekutuan-tanah-melayu"
+      }
+    ],
+    "listenUrl": "https://commons.wikimedia.org/wiki/File:Negaraku_instrumental.ogg",
+    "audio": {
+      "url": "assets/audio/my.mp3",
+      "title": "美国海军乐队 · 器乐版",
+      "credit": "United States Navy Band · Wikimedia Commons",
+      "license": "公有领域（美国联邦政府录音；Commons 标注）",
+      "source": "https://commons.wikimedia.org/wiki/File:Negaraku_instrumental.ogg"
+    }
+  },
+  {
+    "id": "ie",
+    "country": "爱尔兰",
+    "english": "Ireland",
+    "region": "欧洲",
+    "flag": "🇮🇪",
+    "title": "士兵之歌",
+    "originalTitle": "Amhrán na bhFiann · The Soldier’s Song",
+    "adopted": "1926 年采用曲调；通常演唱副歌段",
+    "year": 1926,
+    "cardDate": "1926 · 采用曲调",
+    "composer": "帕特里克·希尼（Patrick Heeney）",
+    "lyricist": "皮达尔·卡尼；利亚姆·奥林译为爱尔兰语",
+    "language": "爱尔兰语（常用）；原词为英语",
+    "theme": "觉醒与独立",
+    "summary": "今天常用爱尔兰语唱出的国歌，最初却以英语写成。它从革命者传唱的歌曲中走来，最后以副歌段成为国家共同的声音。",
+    "storyTitle": "英语写成，爱尔兰语传唱",
+    "story": [
+      "据爱尔兰总理府资料，卡尼在 1909 年末至 1910 年初写成歌词，希尼的曲调也形成于这一时期。英文词于 1912 年发表，歌曲在 1916 年复活节起义中传唱，逐渐与争取独立的历史联系起来。",
+      "奥林的爱尔兰语译词于 1923 年发表，成为今天常听到的版本。1926 年，爱尔兰自由邦行政会议决定采用这首歌的曲调作为国歌；实际演唱采用副歌段，而非原作的全部篇幅。作品语言、发表时间与正式采用，分别留下了不同的历史节点。"
+    ],
+    "timeline": [
+      {
+        "year": "1909—1910",
+        "event": "卡尼与希尼完成歌曲的词曲创作"
+      },
+      {
+        "year": "1923",
+        "event": "奥林的爱尔兰语译词发表"
+      },
+      {
+        "year": "1926",
+        "event": "行政会议决定采用歌曲曲调作为国歌"
+      }
+    ],
+    "sources": [
+      {
+        "title": "爱尔兰总理府 · 国歌的创作与采用",
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/the-national-anthem/"
+      },
+      {
+        "title": "爱尔兰参议院 · 国歌历史与使用报告（2018）",
+        "url": "https://data.oireachtas.ie/ie/oireachtas/committee/dail/32/seanad_public_consultation_committee/reports/2018/2018-07-17_status-treatment-and-use-of-the-national-anthem_en.pdf"
+      }
+    ],
+    "listenUrl": "https://commons.wikimedia.org/wiki/File:United_States_Navy_Band_-_Amhr%C3%A1n_na_bhFiann.ogg",
+    "audio": {
+      "url": "assets/audio/ie.mp3",
+      "title": "美国海军乐队 · 器乐版",
+      "credit": "United States Navy Band / Wikimedia Commons",
+      "license": "公有领域（美国海军公务录音；Commons 标注）",
+      "source": "https://commons.wikimedia.org/wiki/File:United_States_Navy_Band_-_Amhr%C3%A1n_na_bhFiann.ogg"
+    }
+  },
+  {
+    "id": "np",
+    "country": "尼泊尔",
+    "english": "Nepal",
+    "region": "亚洲",
+    "flag": "🇳🇵",
+    "title": "百花盛开",
+    "originalTitle": "सयौं थुँगा फूलका · Sayaun Thunga Phulka",
+    "adopted": "2007 年 8 月 3 日正式公布",
+    "year": 2007,
+    "cardDate": "2007 · 正式公布",
+    "composer": "安伯·古隆（Amber Gurung）",
+    "lyricist": "普拉迪普·库马尔·拉伊（笔名 Byakul Maila）",
+    "language": "尼泊尔语",
+    "theme": "共同的家园",
+    "summary": "这首年轻的国歌以花朵组成花环的意象描写多元社会。2007 年，它接替赞颂君主的旧歌，把共同的土地与人民放在中心。",
+    "storyTitle": "把多样的花朵编成花环",
+    "story": [
+      "2006 年的政治变革后，尼泊尔停用赞颂君主的旧国歌，并通过公开征集寻找新歌词。诗人拉伊以笔名 Byakul Maila 提交的作品获选，音乐家安伯·古隆为它谱曲。2007 年 8 月 3 日，新国歌正式向公众公布。",
+      "歌曲以花环比喻共同体，描写不同族群、语言与文化共享的家园，也把平原、丘陵和喜马拉雅山连接起来。这种强调多样性与团结的表达，成为新时期国家认同的一部分；2015 年宪法附表二收录了国歌。"
+    ],
+    "timeline": [
+      {
+        "year": "2006",
+        "event": "政治变革后停用旧国歌，并征集新作品"
+      },
+      {
+        "year": "2007",
+        "event": "8 月 3 日公布拉伊作词、古隆作曲的新国歌"
+      },
+      {
+        "year": "2015",
+        "event": "新宪法附表二收录国歌"
+      }
+    ],
+    "sources": [
+      {
+        "title": "美联社档案 · 2007 年新国歌公布现场",
+        "url": "https://www.youtube.com/watch?v=uxUBUSpYVxc"
+      },
+      {
+        "title": "尼泊尔国家统计局 · 2023 年统计年鉴（国歌与作者）",
+        "url": "https://giwmscdntwo.gov.np/media/pdf_upload/Nepal%20Statistical%20Year%20book%202023_e3ovoqz.pdf"
+      },
+      {
+        "title": "Constitute · 尼泊尔宪法第 9 条与附表二",
+        "url": "https://www.constituteproject.org/constitution/Nepal_2016?lang=en"
+      }
+    ],
+    "listenUrl": "https://commons.wikimedia.org/wiki/File:Sayaun_Thunga_Phool_Ka_(instrumental).ogg"
+  },
+  {
+    "id": "se",
+    "country": "瑞典",
+    "english": "Sweden",
+    "region": "欧洲",
+    "flag": "🇸🇪",
+    "title": "你古老，你自由",
+    "originalTitle": "Du gamla, du fria",
+    "adopted": "1844 年首次公开演唱；国歌地位由传统形成",
+    "year": 1844,
+    "cardDate": "1844 · 首次演唱",
+    "composer": "瑞典传统民谣（曲调来源）",
+    "lyricist": "理查德·迪贝克（Richard Dybeck）",
+    "language": "瑞典语",
+    "theme": "共同的家园",
+    "summary": "一首民谣配上描绘北国山川的新词，经长久传唱成为瑞典国歌。它没有一个由政治决定划定的诞生日，地位来自传统。",
+    "storyTitle": "民谣怎样成为国歌？",
+    "story": [
+      "1844 年，民俗研究者理查德·迪贝克为一支流传于西曼兰的老民谣写下两段歌词，并在斯德哥尔摩公开演唱。歌曲描绘北方的山川、阳光与草地，其最初的情感空间比现代国界更宽，指向熟悉的北欧家园。",
+      "十九世纪与二十世纪之交，它逐渐成为爱国仪式中的代表歌曲。瑞典王室资料特别说明，这首歌从未通过政治决定正式定为国歌，其地位完全立足于传统。如今在国事访问和体育赛事中，它依然自然地代表着瑞典。"
+    ],
+    "timeline": [
+      {
+        "year": "1844",
+        "event": "迪贝克以传统民谣填词，并在斯德哥尔摩公开演唱"
+      },
+      {
+        "year": "约 1900",
+        "event": "逐渐形成爱国颂歌与国歌的社会地位"
+      },
+      {
+        "year": "至今",
+        "event": "以传统为基础，在国家仪式与体育赛事中使用"
+      }
+    ],
+    "sources": [
+      {
+        "title": "瑞典王室 · 国家象征与国歌的传统地位",
+        "url": "https://www.kungahuset.se/sveriges-monarki/kungahusets-symboler"
+      },
+      {
+        "title": "瑞典议会档案 · 国歌历史说明（2003 年议案）",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/nationalsang_gr02k264/"
+      }
+    ],
+    "listenUrl": "https://commons.wikimedia.org/wiki/File:Du_gamla_du_fria.mp3",
+    "audio": {
+      "url": "assets/audio/se.mp3",
+      "title": "Harmonica 合唱团 · 合唱版",
+      "credit": "Sofie Sigrinn / Anders Ewaldz / Harmonica",
+      "license": "CC BY-SA 4.0；录音未修改",
+      "source": "https://commons.wikimedia.org/wiki/File:Du_gamla_du_fria.mp3",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "id": "tz",
+    "country": "坦桑尼亚",
+    "english": "Tanzania",
+    "region": "非洲",
+    "flag": "🇹🇿",
+    "title": "天佑非洲",
+    "originalTitle": "Mungu ibariki Afrika",
+    "adopted": "1961 年坦噶尼喀采用；1964 年联合后沿用",
+    "year": 1961,
+    "cardDate": "1961 · 首次采用",
+    "composer": "伊诺克·桑通加（Enoch Sontonga）",
+    "lyricist": "斯瓦希里语改编者未能确证；原作来自桑通加的赞美诗",
+    "language": "斯瓦希里语",
+    "theme": "共同的家园",
+    "summary": "一首诞生于南非的赞美诗，用斯瓦希里语唱进东非的独立时刻。它祝福自己的国家，也将目光投向整个非洲。",
+    "storyTitle": "跨过国界的同一段旋律",
+    "story": [
+      "坦桑尼亚国歌采用桑通加在 1897 年写成的《天佑非洲》旋律，以斯瓦希里语演唱。这支源于南非的赞美诗曾在多地传播，承载了超越单一国家的非洲认同；斯瓦希里语歌词的具体作者则没有得到一致确认。",
+      "1961 年，坦噶尼喀独立时采用这首歌。1964 年坦噶尼喀与桑给巴尔联合后，新国家继续沿用。今天听到它，再听南非国歌开头，便能发现相同音乐传统在不同语言和国家历史中的回响。"
+    ],
+    "timeline": [
+      {
+        "year": "1897",
+        "event": "桑通加创作原曲《天佑非洲》"
+      },
+      {
+        "year": "1961",
+        "event": "坦噶尼喀独立时采用斯瓦希里语版本"
+      },
+      {
+        "year": "1964",
+        "event": "与桑给巴尔联合后，国歌继续沿用"
+      }
+    ],
+    "sources": [
+      {
+        "title": "坦桑尼亚驻马来西亚使馆 · 语言、文化与国歌",
+        "url": "https://www.my.tzembassy.go.tz/tanzania/category/people-and-culture"
+      },
+      {
+        "title": "维基百科 · 坦桑尼亚国歌的翻译与采用历史",
+        "url": "https://en.wikipedia.org/wiki/Mungu_ibariki_Afrika"
+      }
+    ],
+    "listenUrl": "https://commons.wikimedia.org/wiki/File:Tanzanian_national_anthem,_performed_by_the_United_States_Navy_Band.oga",
+    "audio": {
+      "url": "assets/audio/tz.mp3",
+      "title": "美国海军乐队 · 器乐版",
+      "credit": "United States Navy Band · Wikimedia Commons",
+      "license": "公有领域（美国联邦政府录音；Commons 标注）",
+      "source": "https://commons.wikimedia.org/wiki/File:Tanzanian_national_anthem,_performed_by_the_United_States_Navy_Band.oga"
+    }
   },
   {
     "id": "za",
