@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#f4f3ed">
-  <meta name="description" content="回响：一本可以听的世界国歌图鉴。探索六大洲 24 个国家的国歌、历史故事与旋律。">
+  <meta name="description" content="回响：一本可以听的世界国歌图鉴。探索世界各地的国歌、历史故事与旋律。">
   <title>回响 ECHOES · 世界国歌图鉴</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
@@ -20,9 +20,9 @@
   </header>
   <main>
     <section class="hero wrap" aria-labelledby="hero-title">
-      <div class="hero-copy"><p class="eyebrow"><span></span> THE WORLD, IN ANTHEMS</p><h1 id="hero-title">听见世界的<br>另一种<span class="hero-word">语言<svg viewBox="0 0 200 14" aria-hidden="true"><path d="M3 9 Q95 -4 197 7 M15 12 Q104 4 183 11"/></svg></span>。</h1><p class="hero-description">一段旋律，一页历史，一个国家的记忆。<br>从熟悉的前奏出发，遇见国歌背后不熟悉的故事。</p><a class="primary-button" href="#collection">翻开国歌图鉴 <span aria-hidden="true">↓</span></a><div class="hero-stats"><div><strong>24</strong><span>国家与旋律</span></div><div><strong>6</strong><span>大洲的回响</span></div><p>戴上耳机<br>让好奇心带路。</p></div></div>
+      <div class="hero-copy"><p class="eyebrow"><span></span> THE WORLD, IN ANTHEMS</p><h1 id="hero-title">听见世界的<br>另一种<span class="hero-word">语言<svg viewBox="0 0 200 14" aria-hidden="true"><path d="M3 9 Q95 -4 197 7 M15 12 Q104 4 183 11"/></svg></span>。</h1><p class="hero-description">一段旋律，一页历史，一个国家的记忆。<br>从熟悉的前奏出发，遇见国歌背后不熟悉的故事。</p><a class="primary-button" href="#collection">翻开国歌图鉴 <span aria-hidden="true">↓</span></a><div class="hero-stats"><div><strong data-country-count>25</strong><span>国家与旋律</span></div><div><strong>6</strong><span>大洲的回响</span></div><p>戴上耳机<br>让好奇心带路。</p></div></div>
       <div class="hero-art" aria-label="一张承载世界旋律的黑胶唱片" role="img">
-        <div class="record-sleeve"><span>THE ECHOES COLLECTION</span><div class="sleeve-orbit"></div><span class="sleeve-bottom">VOL. 01<br>24 VOICES · ONE WORLD</span></div>
+        <div class="record-sleeve"><span>THE ECHOES COLLECTION</span><div class="sleeve-orbit"></div><span class="sleeve-bottom">VOL. 01<br>MANY VOICES · ONE WORLD</span></div>
         <div class="vinyl"><div class="vinyl-shine"></div><div class="record-label"><svg class="globe-art" viewBox="0 0 200 200" aria-hidden="true"><defs><clipPath id="earthClip"><circle cx="100" cy="100" r="77"/></clipPath></defs><g fill="none" stroke="currentColor" stroke-width=".8" opacity=".32"><circle cx="100" cy="100" r="77"/><ellipse cx="100" cy="100" rx="40" ry="77"/><ellipse cx="100" cy="100" rx="64" ry="77"/><ellipse cx="100" cy="100" rx="77" ry="28"/><ellipse cx="100" cy="100" rx="70" ry="55"/><path d="M23 100h154M100 23v154"/></g><g fill="currentColor" opacity=".86" clip-path="url(#earthClip)"><path d="m70 30 20 4 8 12-14 10-2 14-13 4-5 14-10-6-7-16-11-4 6-15 18-4zM64 88l17 2 15 15-2 15-10 9-1 16-10 19-5-10 3-16-9-16-2-15-9-8zM112 49l14-6 14 2 10-8 29 23 7 22-20 11-13-4-8 11-13-13-7-15-13 2-10-9zM108 80l18-1 13 11-2 18-12 18-11-5-1-15-12-13zM151 132l16-7 16 8-2 14-16 8-14-11z"/></g><circle cx="100" cy="100" r="5" fill="#173e3b"/><circle cx="100" cy="100" r="2" fill="#e9e2ba"/></svg><span>SOUNDS OF THE WORLD</span></div></div>
         <div class="record-note"><span class="note-dot"></span> 每一种旋律，都有来处。</div><span class="art-caption">33⅓ RPM / AN ATLAS FOR YOUR EARS</span><span class="orbit-star" aria-hidden="true">✳</span>
       </div>
@@ -36,7 +36,7 @@
       <div id="country-grid" class="country-grid" aria-busy="true"><div class="loading-state">正在翻开图鉴…</div></div>
       <div id="empty-state" class="empty-state" hidden><span aria-hidden="true">◎</span><h3 id="empty-title">还没有找到这段旋律</h3><p id="empty-description">换个关键词，或去另一片大陆看看。</p><button id="clear-filters" class="text-button">清除筛选，浏览全部 ↗</button></div>
       <button id="load-more" class="load-more" hidden>继续翻阅 <span>↓</span></button>
-      <p class="collection-note">首辑精选 24 国，涵盖六大洲。这里是一份探索的起点，并非全球完整名录。</p>
+      <p class="collection-note">目前收录 <span data-country-count>25</span> 国，涵盖六大洲。这是一份逐步扩充的收藏，尚未覆盖全部国家。</p>
     </section>
     <section id="stories" class="story-section"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">BEYOND THE MELODY</p><h2>旋律落下，故事还在。</h2></div><span class="small-label">三个角度，重新认识国歌</span></div><div class="story-grid">
       <button class="story-tile story-one" data-country="za"><span class="story-index">01 / 共同的家园</span><div class="story-graphic sound-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><h3>五种语言，<br>同一首歌。</h3><p>南非 · 当不同的声音走到一起</p><span class="story-open">读这个故事 <b>↗</b></span></button>

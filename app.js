@@ -6,7 +6,7 @@ let favorites = new Set();
 try { favorites = new Set(JSON.parse(localStorage.getItem('echoes-favorites') || '[]')); } catch { /* Browsing remains available when storage is disabled. */ }
 const escapeHTML = text => String(text ?? '').replace(/[&<>"']/g, char => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[char]));
 const h = escapeHTML;
-const cardDates = { cn:'1949 · 成为代国歌', jp:'1999 · 法律确立', in:'1950 · 正式采用', kr:'1948 · 官方使用', id:'1945 · 独立时采用', sg:'1965 · 独立后沿用', au:'1984 · 正式确立', nz:'1977 · 双国歌之一', fr:'1795 · 首次采用', de:'1991 · 统一后确认', gb:'19 世纪初 · 惯例形成', it:'2017 · 法律确认', es:'1997 · 现行规范', nl:'1932 · 正式采用', us:'1931 · 正式采用', ca:'1980 · 正式采用', mx:'1943 · 官方定版', br:'1890 · 确认曲调', ar:'1813 · 正式采用', cl:'1847 · 更新歌词', za:'1997 · 合并版本', ke:'1963 · 独立时采用', ng:'2024 · 恢复使用', eg:'1979 · 正式采用' };
+const cardDates = { kp:'1947 · 词曲选定', cn:'1949 · 成为代国歌', jp:'1999 · 法律确立', in:'1950 · 正式采用', kr:'1948 · 官方使用', id:'1945 · 独立时采用', sg:'1965 · 独立后沿用', au:'1984 · 正式确立', nz:'1977 · 双国歌之一', fr:'1795 · 首次采用', de:'1991 · 统一后确认', gb:'19 世纪初 · 惯例形成', it:'2017 · 法律确认', es:'1997 · 现行规范', nl:'1932 · 正式采用', us:'1931 · 正式采用', ca:'1980 · 正式采用', mx:'1943 · 官方定版', br:'1890 · 确认曲调', ar:'1813 · 正式采用', cl:'1847 · 更新歌词', za:'1997 · 合并版本', ke:'1963 · 独立时采用', ng:'2024 · 恢复使用', eg:'1979 · 正式采用' };
 const playIcon = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>';
 let toastTimer;
 function toast(message) { $('#toast').textContent = message; $('#toast').classList.add('visible'); clearTimeout(toastTimer); toastTimer = setTimeout(() => $('#toast').classList.remove('visible'), 2500); }
@@ -21,7 +21,7 @@ function toggleFavorite(id) {
 }
 function filteredCountries() {
   const query = state.query.trim().toLocaleLowerCase();
-  let countries = state.countries.filter(country => (state.region === '全部' || country.region === state.region) && (!state.onlyFavorites || favorites.has(country.id)) && (!query || [country.country, country.english, country.id, country.title, country.originalTitle, country.summary, country.storyTitle, country.theme, country.language, country.composer, country.lyricist, ...country.story].join(' ').toLocaleLowerCase().includes(query)));
+  let countries = state.countries.filter(country => (state.region === '全部' || country.region === state.region) && (!state.onlyFavorites || favorites.has(country.id)) && (!query || [country.country, country.english, country.id, country.title, country.originalTitle, ...(country.aliases || []), country.summary, country.storyTitle, country.theme, country.language, country.composer, country.lyricist, ...country.story].join(' ').toLocaleLowerCase().includes(query)));
   if (state.sort === 'year') countries.sort((a,b) => a.year - b.year);
   if (state.sort === 'name') countries.sort((a,b) => a.english.localeCompare(b.english));
   return countries;
@@ -108,6 +108,7 @@ async function init() {
       if(!response.ok) throw new Error('Collection unavailable');
       state.countries = await response.json();
     }
+    document.querySelectorAll('[data-country-count]').forEach(element => { element.textContent = state.countries.length; });
     favorites = new Set([...favorites].filter(id => state.countries.some(country => country.id === id)));
     updateFavoriteCount(); renderRegions(); renderGrid();
   } catch {
