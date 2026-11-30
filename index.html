@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#f4f3ed">
-  <meta name="description" content="回响：一本可以听的世界国歌图鉴。探索世界各地的国歌、历史故事与旋律。">
+  <meta name="description" content="回响：一本可以听的世界国歌图鉴。探索世界各地的国歌原文、中文释义、历史故事与旋律。">
   <title>回响 ECHOES · 世界国歌图鉴</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
-  <script src="countries.js?v=0586b5939d" defer></script>
-  <script src="app.js?v=0d186e9b7c" defer></script>
+  <link rel="stylesheet" href="style.css?v=161dba5637">
+  <script src="countries.js?v=842e3954eb" defer></script>
+  <script src="app.js?v=1145298b0a" defer></script>
 </head>
 <body>
   <a href="#collection" class="skip-link">跳到国歌图鉴</a>
@@ -29,7 +29,7 @@
     </section>
     <section class="featured-story wrap" aria-label="编辑选读"><span class="feature-label">从这个故事开始</span><span class="feature-flag" aria-hidden="true">🇫🇷</span><button data-country="fr">诞生于斯特拉斯堡，为什么却叫《马赛曲》？<span aria-hidden="true">↗</span></button><span class="feature-type">一首歌的旅程</span></section>
     <section id="collection" class="collection wrap" aria-labelledby="collection-title">
-      <div class="section-heading"><div><p class="eyebrow">EXPLORE THE COLLECTION</p><h2 id="collection-title">世界很大，一首首听。</h2></div><p>先选一个地方，或跟着好奇心走。</p></div>
+      <div class="section-heading"><div><p class="eyebrow">EXPLORE THE COLLECTION</p><h2 id="collection-title">世界很大，一首首听。</h2></div><p>点开国家，边听国歌，边读歌词与故事。</p></div>
       <div class="collection-tools"><div class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input type="search" id="search" placeholder="搜索国家、国歌或故事关键词" aria-label="搜索国家、国歌或故事关键词"><kbd>/</kbd></div><div class="view-tools"><button id="favorites-filter" aria-pressed="false"><span aria-hidden="true">♡</span> 只看收藏</button><label class="sort-control"><span class="sr-only">排序方式</span><select id="sort"><option value="curated">图鉴顺序</option><option value="year">历史节点 ↑</option><option value="name">国家名称 A–Z</option></select></label></div></div>
       <div class="filter-row"><div id="region-filters" class="region-filters" aria-label="按大洲筛选"></div><span id="results-count" role="status" aria-live="polite">正在整理图鉴…</span></div>
       <div id="active-theme" class="active-theme" hidden></div>
@@ -43,7 +43,7 @@
       <button class="story-tile story-two" data-country="es"><span class="story-index">02 / 历史的回声</span><div class="story-graphic silent-notes" aria-hidden="true">𝄞 <span>— — —</span></div><h3>没有歌词，<br>也能一起共鸣。</h3><p>西班牙 · 《皇家进行曲》的留白</p><span class="story-open">读这个故事 <b>↗</b></span></button>
       <button class="story-tile story-three" data-country="cn"><span class="story-index">03 / 觉醒与独立</span><div class="story-graphic film-strip" aria-hidden="true"><i></i><i></i><i></i></div><h3>从电影银幕，<br>走进共同记忆。</h3><p>中国 · 《义勇军进行曲》的起点</p><span class="story-open">读这个故事 <b>↗</b></span></button>
     </div></div></section>
-    <section class="about wrap" id="about"><span class="about-mark" aria-hidden="true">“</span><div><h2>听一首歌，也读一小段世界。</h2><p>国歌记录着独立、团结、信念，也记录着复杂的时代。回响把散落的旋律与历史整理在一起，让每一次聆听都有一点新的发现。</p><p class="about-detail">故事依据政府、档案馆等公开资料编写；各条目附参考来源与录音说明。收藏保存在当前浏览器中。<br>资料整理于 2026 年 11 月 · 不收录完整歌词</p></div><button class="about-random" data-random aria-label="随机探索一个国家"><span>下一站<br>交给偶然</span><b aria-hidden="true">↗</b></button></section>
+    <section class="about wrap" id="about"><span class="about-mark" aria-hidden="true">“</span><div><h2>听一首歌，也读一小段世界。</h2><p>国歌记录着独立、团结、信念，也记录着复杂的时代。回响把散落的旋律与历史整理在一起，让每一次聆听都有一点新的发现。</p><p class="about-detail">故事依据政府、档案馆等公开资料编写；各条目附参考来源与录音说明。收藏保存在当前浏览器中。<br>资料整理于 2026 年 11 月 · 各条目标明歌词版本与收录范围</p></div><button class="about-random" data-random aria-label="随机探索一个国家"><span>下一站<br>交给偶然</span><b aria-hidden="true">↗</b></button></section>
   </main>
   <footer class="site-footer wrap"><a href="#" class="brand"><b>回响</b><span class="brand-en">ECHOES</span></a><span>一份关于音乐与世界的好奇心。</span><a href="#collection">回到图鉴 ↑</a></footer>
   <dialog id="country-dialog" aria-labelledby="dialog-title"><button id="dialog-close" class="dialog-close" aria-label="关闭详情">×</button><div id="dialog-content"></div></dialog>
