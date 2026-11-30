@@ -1,0 +1,1256 @@
+[
+  {
+    "id": "cn",
+    "country": "中国",
+    "english": "China",
+    "region": "亚洲",
+    "flag": "🇨🇳",
+    "title": "义勇军进行曲",
+    "originalTitle": "义勇军进行曲 · March of the Volunteers",
+    "adopted": "1949 年代国歌；1982 年恢复原词；2004 年入宪",
+    "year": 1949,
+    "composer": "聂耳",
+    "lyricist": "田汉",
+    "language": "汉语",
+    "theme": "觉醒与独立",
+    "summary": "从《风云儿女》的电影主题歌，到传遍各地的抗战歌曲，再到国歌，这段旋律保留着民族危亡年代的紧迫呼声。",
+    "storyTitle": "一首从银幕走出来的国歌",
+    "story": [
+      "1935 年，《义勇军进行曲》作为电影《风云儿女》的主题歌问世。田汉写词，聂耳谱曲；歌曲在抗日救亡运动中广为传唱，从银幕走入街头与集会。",
+      "1949 年，政协第一届全体会议决定以它为代国歌。歌词一度在 1978 年改写，1982 年恢复田汉原词；2004 年，《义勇军进行曲》作为国歌写入宪法。今天听到的旋律与文字，承载着这段曲折的历史。"
+    ],
+    "timeline": [
+      {
+        "year": "1935",
+        "event": "作为电影《风云儿女》主题歌问世"
+      },
+      {
+        "year": "1949",
+        "event": "被确定为中华人民共和国代国歌"
+      },
+      {
+        "year": "1982 / 2004",
+        "event": "恢复原词，后作为国歌写入宪法"
+      }
+    ],
+    "sources": [
+      {
+        "title": "中国国家博物馆 · 首版国歌唱片",
+        "url": "https://www.chnmuseum.cn/zp/zpml/gshww/202208/t20220817_257044.shtml"
+      },
+      {
+        "title": "中央政府驻港联络办 · 中华人民共和国国歌",
+        "url": "https://www.locpg.gov.cn/zggq/2014-01/04/c_125956230.htm"
+      }
+    ],
+    "listenUrl": "https://www.cmab.gov.hk/tc/issues/national_anthem.htm",
+    "audio": {
+      "url": "assets/audio/cn.mp3",
+      "title": "美国海军军乐队 · 器乐版",
+      "credit": "United States Navy Band / Wikimedia Commons",
+      "license": "Public domain（美国海军录音；详见来源页）",
+      "source": "https://commons.wikimedia.org/wiki/File:March_of_the_Volunteers_instrumental.ogg"
+    }
+  },
+  {
+    "id": "fr",
+    "country": "法国",
+    "english": "France",
+    "region": "欧洲",
+    "flag": "🇫🇷",
+    "title": "马赛曲",
+    "originalTitle": "La Marseillaise",
+    "adopted": "1795 首次采用 · 1879 恢复",
+    "year": 1879,
+    "composer": "克洛德·约瑟夫·鲁热·德·利尔",
+    "lyricist": "克洛德·约瑟夫·鲁热·德·利尔",
+    "language": "法语",
+    "theme": "觉醒与独立",
+    "summary": "名字属于马赛，旋律却诞生在斯特拉斯堡。一首为莱茵军团写下的战歌，随着志愿军走向巴黎，也走进法国历史。",
+    "storyTitle": "为什么叫《马赛曲》，却不生于马赛？",
+    "story": [
+      "1792 年 4 月，军官鲁热·德·利尔在斯特拉斯堡写下《莱茵军团战歌》。后来，来自马赛的志愿军唱着它参与巴黎的革命行动，歌曲因此与马赛的名字联系在一起。",
+      "1795 年，它首次成为法国国歌，此后经历禁唱和重新流行。第三共和国于 1879 年恢复其国歌地位；乐队间的演奏差异又促成了 1887 年标准版本的制定。今天听到的雄壮旋律，也保留着这些历史转折。"
+    ],
+    "timeline": [
+      {
+        "year": "1792",
+        "event": "在斯特拉斯堡写成，随马赛志愿军传播"
+      },
+      {
+        "year": "1795",
+        "event": "首次被定为国歌"
+      },
+      {
+        "year": "1879",
+        "event": "第三共和国恢复其国歌地位"
+      }
+    ],
+    "sources": [
+      {
+        "title": "法国总统府 · 《马赛曲》的历史",
+        "url": "https://www.elysee.fr/en/french-presidency/la-marseillaise-by-rouget-de-lisle"
+      }
+    ],
+    "listenUrl": "https://www.elysee.fr/en/french-presidency/la-marseillaise-by-rouget-de-lisle",
+    "audio": {
+      "url": "assets/audio/fr.mp3",
+      "title": "马赛曲 · 器乐版",
+      "credit": "United States Navy Band / Wikimedia Commons",
+      "license": "公有领域；美国海军公务录音",
+      "source": "https://commons.wikimedia.org/wiki/File:La_Marseillaise.ogg",
+      "remoteUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/La_Marseillaise.ogg"
+    }
+  },
+  {
+    "id": "jp",
+    "country": "日本",
+    "english": "Japan",
+    "region": "亚洲",
+    "flag": "🇯🇵",
+    "title": "君之代",
+    "originalTitle": "君が代 · Kimigayo",
+    "adopted": "长期沿用；1999 年法律确立",
+    "year": 1999,
+    "composer": "林广守名义发表；弗朗茨·埃克特编配",
+    "lyricist": "古代和歌，作者不详",
+    "language": "日语",
+    "theme": "历史的回声",
+    "summary": "古老和歌遇见近代国家仪式：现行旋律在 1880 年形成，又在长期沿用之后，于 1999 年取得明确法律地位。",
+    "storyTitle": "千年前的和歌，近代的旋律",
+    "story": [
+      "《君之代》的歌词源自古代和歌，在十世纪的《古今和歌集》中可以找到其早期形式。它曾用于祝贺与宴会；歌词的年代远早于今天所听到的国歌旋律。",
+      "十九世纪曾出现另一版配曲，后来被替换。1880 年，宫廷音乐传统与德国音乐家埃克特的西式编配相遇，形成现行旋律。歌曲长期用于国家仪式，直到 1999 年才由《国旗及国歌法》明确为国歌。"
+    ],
+    "timeline": [
+      {
+        "year": "10 世纪",
+        "event": "歌词的早期形式见于《古今和歌集》"
+      },
+      {
+        "year": "1880",
+        "event": "现行旋律首次在宫廷演奏"
+      },
+      {
+        "year": "1999",
+        "event": "国歌地位由法律明确"
+      }
+    ],
+    "sources": [
+      {
+        "title": "日本外务省 Web Japan · 国旗与国歌",
+        "url": "https://web-japan.org/factsheet/en/pdf/11NFlagAnthem.pdf"
+      },
+      {
+        "title": "日本艺术文化振兴会 · 雅乐与近代音乐",
+        "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc22/en/influence/ongaku/index01.html"
+      }
+    ],
+    "listenUrl": "https://en.wikipedia.org/wiki/Kimigayo",
+    "audio": {
+      "url": "assets/audio/jp.mp3",
+      "title": "美国海军军乐队 · 器乐版",
+      "credit": "United States Navy Band / Wikimedia Commons",
+      "license": "Public domain（美国海军录音；详见来源页）",
+      "source": "https://commons.wikimedia.org/wiki/File:Kimi_ga_Yo_instrumental.ogg"
+    }
+  },
+  {
+    "id": "us",
+    "country": "美国",
+    "english": "United States",
+    "region": "北美洲",
+    "flag": "🇺🇸",
+    "title": "星条旗永不落",
+    "originalTitle": "The Star-Spangled Banner",
+    "adopted": "1931",
+    "year": 1931,
+    "composer": "约翰·斯塔福德·史密斯",
+    "lyricist": "弗朗西斯·斯科特·基",
+    "language": "英语",
+    "theme": "觉醒与独立",
+    "summary": "一夜炮火之后，麦克亨利堡的旗帜依然飘扬。律师写下的诗，配上英国旧曲，历经一个多世纪才成为国歌。",
+    "storyTitle": "黎明时分，一面仍在飘扬的旗",
+    "story": [
+      "1814 年 9 月，弗朗西斯·斯科特·基目睹英军轰击巴尔的摩的麦克亨利堡。战斗过后仍然飘扬的旗帜，促使他写下诗篇《保卫麦克亨利堡》，后来以《星条旗永不落》之名流传。",
+      "它的旋律并非为这首诗新写，而是来自英国作曲家约翰·斯塔福德·史密斯的旧曲。歌曲在军队和公共生活中逐渐普及，直到 1931 年 3 月 3 日，才由法律正式确定为美国国歌。"
+    ],
+    "timeline": [
+      {
+        "year": "1814",
+        "event": "麦克亨利堡战斗激发歌词创作"
+      },
+      {
+        "year": "1916",
+        "event": "总统要求在军事场合使用"
+      },
+      {
+        "year": "1931",
+        "event": "法律正式确立国歌地位"
+      }
+    ],
+    "sources": [
+      {
+        "title": "美国国会图书馆 · 国歌史料指南",
+        "url": "https://guides.loc.gov/star-spangled-banner"
+      },
+      {
+        "title": "美国国家公园管理局 · 国歌历史",
+        "url": "https://www.nps.gov/fomc/learn/historyculture/the-national-anthem.htm"
+      }
+    ],
+    "listenUrl": "https://www.youtube.com/watch?v=zIrUEwvsf08",
+    "audio": {
+      "url": "assets/audio/us.mp3",
+      "title": "星条旗永不落 · 器乐版",
+      "credit": "United States Navy Band / Wikimedia Commons",
+      "license": "公有领域；美国海军公务录音",
+      "source": "https://commons.wikimedia.org/wiki/File:Star_Spangled_Banner_instrumental.ogg",
+      "remoteUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Star_Spangled_Banner_instrumental.ogg"
+    }
+  },
+  {
+    "id": "gb",
+    "country": "英国",
+    "english": "United Kingdom",
+    "region": "欧洲",
+    "flag": "🇬🇧",
+    "title": "天佑国王",
+    "originalTitle": "God Save the King",
+    "adopted": "19 世纪初形成国歌惯例",
+    "year": 1800,
+    "composer": "佚名",
+    "lyricist": "佚名；歌词依传统流传",
+    "language": "英语",
+    "theme": "历史的回声",
+    "summary": "它没有一个明确的法定诞生日。十八世纪伦敦剧院里的歌声，逐渐变成迎接君主的习惯，最终成为英国国歌。",
+    "storyTitle": "从剧院散场曲，到国家的惯例",
+    "story": [
+      "1745 年，这首爱国歌曲在伦敦公开演出。德鲁里巷皇家剧院在戏剧结束后演奏它，大受欢迎，其他剧院很快效仿。用这首歌迎接君主的习惯，也由此传播开来。",
+      "到十九世纪初，它逐渐被称为国歌，词曲作者却仍不确定。英国王室说明，歌词依传统沿用，没有单一的正式授权文本；君主为女王时，歌名和相应称谓会随之改变。正式场合通常只唱第一节。"
+    ],
+    "timeline": [
+      {
+        "year": "1745",
+        "event": "在伦敦公开演唱，并由剧院传播"
+      },
+      {
+        "year": "19 世纪初",
+        "event": "逐渐被称作国歌，无单一法定采用年"
+      }
+    ],
+    "sources": [
+      {
+        "title": "英国王室 · 国歌的由来与惯例",
+        "url": "https://www.royal.uk/encyclopedia/national-anthem"
+      }
+    ],
+    "listenUrl": "https://commons.wikimedia.org/wiki/File:United_States_Navy_Band_-_God_Save_the_Queen.oga",
+    "audio": {
+      "url": "assets/audio/gb.mp3",
+      "title": "天佑国王 · 器乐版",
+      "credit": "United States Navy Band / Wikimedia Commons",
+      "license": "公有领域；美国海军公务录音",
+      "source": "https://commons.wikimedia.org/wiki/File:United_States_Navy_Band_-_God_Save_the_Queen.oga",
+      "remoteUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/United_States_Navy_Band_-_God_Save_the_Queen.oga"
+    },
+    "yearNote": "仅用于排序；19 世纪初形成惯例，没有单一法定采用年。"
+  },
+  {
+    "id": "za",
+    "country": "南非",
+    "english": "South Africa",
+    "region": "非洲",
+    "flag": "🇿🇦",
+    "title": "南非国歌",
+    "originalTitle": "National Anthem of South Africa",
+    "adopted": "1997 年（现行合并版本）",
+    "year": 1997,
+    "composer": "伊诺克·松通加／马蒂努斯·德·维利耶",
+    "lyricist": "松通加、兰根霍芬等；多语言改编",
+    "language": "科萨语、祖鲁语、塞索托语、南非语、英语",
+    "theme": "共同的家园",
+    "summary": "两首承载不同历史的歌，被接成同一首国歌。五种语言依次响起，让国家的多元与和解成为可以听见的声音。",
+    "storyTitle": "五种语言，唱向同一个未来",
+    "story": [
+      "《天佑非洲》由教师松通加于 1897 年写成，后来成为反种族隔离运动中的歌声；《南非的呼唤》则曾是旧国歌。1994 年，南非一度让两首歌共同拥有国歌地位。",
+      "1997 年公布的现行版本，将两者缩编并连接在一起。科萨语、祖鲁语、塞索托语、南非语和英语依次出现。它没有抹去旋律间的差异，而是把不同的历史与语言放进一次共同的演唱。"
+    ],
+    "timeline": [
+      {
+        "year": "1897",
+        "event": "松通加写成《天佑非洲》"
+      },
+      {
+        "year": "1994",
+        "event": "两首歌曲并列为国歌"
+      },
+      {
+        "year": "1997",
+        "event": "公布现行多语言合并版本"
+      }
+    ],
+    "sources": [
+      {
+        "title": "南非政府 · 国歌的历史与五种语言",
+        "url": "https://www.gov.za/about-sa/national-anthem"
+      },
+      {
+        "title": "南非政府 · 国家身份手册",
+        "url": "https://www.gov.za/sites/default/files/gcis_documents/National-Identity-Passport-booklet.pdf"
+      }
+    ],
+    "listenUrl": "https://www.gov.za/about-sa/national-anthem",
+    "audio": {
+      "url": "assets/audio/za.mp3",
+      "title": "美国海军乐队 · 器乐版",
+      "credit": "United States Navy Band · Wikimedia Commons",
+      "license": "公有领域（美国联邦政府作品；Commons 标注）",
+      "source": "https://commons.wikimedia.org/wiki/File%3ASouth_African_national_anthem.oga"
+    }
+  },
+  {
+    "id": "de",
+    "country": "德国",
+    "english": "Germany",
+    "region": "欧洲",
+    "flag": "🇩🇪",
+    "title": "德意志之歌（第三节）",
+    "originalTitle": "Das Lied der Deutschen · dritte Strophe",
+    "adopted": "1952 采用 · 1991 确认第三节",
+    "year": 1991,
+    "composer": "约瑟夫·海顿",
+    "lyricist": "奥古斯特·海因里希·霍夫曼·冯·法勒斯莱本",
+    "language": "德语",
+    "theme": "共同的家园",
+    "summary": "海顿的旋律配上十九世纪的诗，经过历史重新选择，今天以第三节中对统一、正义与自由的向往代表德国。",
+    "storyTitle": "同一首歌，为什么只唱第三节？",
+    "story": [
+      "1841 年，霍夫曼·冯·法勒斯莱本以海顿的旋律为基础写下《德意志之歌》，表达当时对自由与国家统一的向往。歌曲于 1922 年成为国歌，随后其第一节被纳粹政权滥用。",
+      "1952 年，联邦德国重新采用这首歌，并规定正式场合演唱第三节。德国统一后，1991 年总统与总理的通信确认第三节作为国歌。理解今天的版本，需要把它与整首历史歌曲区分开来。"
+    ],
+    "timeline": [
+      {
+        "year": "1841",
+        "event": "霍夫曼以海顿旋律填词"
+      },
+      {
+        "year": "1952",
+        "event": "联邦德国采用，正式场合演唱第三节"
+      },
+      {
+        "year": "1991",
+        "event": "统一后的德国确认第三节为国歌"
+      }
+    ],
+    "sources": [
+      {
+        "title": "德国联邦政府 · 国歌的历史与现行版本",
+        "url": "https://www.bundesregierung.de/breg-de/schwerpunkte/nationalhymne-deutschland-461412"
+      }
+    ],
+    "listenUrl": "https://www.bundesregierung.de/breg-de/schwerpunkte/nationalhymne-deutschland-461412",
+    "audio": {
+      "url": "assets/audio/de.mp3",
+      "title": "德意志之歌（第三节） · 器乐版",
+      "credit": "United States Navy Band / Wikimedia Commons",
+      "license": "公有领域；美国海军公务录音",
+      "source": "https://commons.wikimedia.org/wiki/File:German_national_anthem_performed_by_the_US_Navy_Band.ogg",
+      "remoteUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/German_national_anthem_performed_by_the_US_Navy_Band.ogg"
+    }
+  },
+  {
+    "id": "in",
+    "country": "印度",
+    "english": "India",
+    "region": "亚洲",
+    "flag": "🇮🇳",
+    "title": "人民的意志",
+    "originalTitle": "जन गण मन · Jana Gana Mana",
+    "adopted": "1950 年 1 月 24 日",
+    "year": 1950,
+    "composer": "拉宾德拉纳特·泰戈尔",
+    "lyricist": "拉宾德拉纳特·泰戈尔",
+    "language": "孟加拉语原作；官方文本以天城文书写",
+    "theme": "共同的家园",
+    "summary": "泰戈尔的一首五节诗歌，第一节成为国歌。山川与地域之名依次出现，把辽阔而多样的土地连接在同一段旋律中。",
+    "storyTitle": "五节长诗中的第一节",
+    "story": [
+      "1911 年，泰戈尔创作的歌曲在加尔各答的印度国民大会党年会上首次演唱。原作共有五节，而今天作为国歌演唱的，只是其中第一节。地域、山脉和河流的名字组成了一幅声音中的地图。",
+      "1950 年 1 月 24 日，制宪会议正式采用《人民的意志》为国歌。按印度内政部公布的版本，完整国歌的演奏约需 52 秒；这与原作五节全部演唱的长度并不是一回事。"
+    ],
+    "timeline": [
+      {
+        "year": "1911",
+        "event": "在加尔各答首次公开演唱"
+      },
+      {
+        "year": "1950",
+        "event": "制宪会议采用其第一节为国歌"
+      }
+    ],
+    "sources": [
+      {
+        "title": "印度外交部 · India: A Dynamic Democracy",
+        "url": "https://www.mea.gov.in/Uploads/PublicationDocs/184_india-dynamic-democracy.pdf"
+      },
+      {
+        "title": "印度内政部 · 国歌演唱与演奏规定",
+        "url": "https://www.mha.gov.in/files/national_flag_emblem_anthem_documents/5Orders_relatingto_singingplayingNationalsong_NationalAnthemofIndiaEng_09072026_0_4.pdf"
+      },
+      {
+        "title": "尼赫鲁档案馆 · 关于国歌音乐的内阁备忘录",
+        "url": "https://nehruarchive.in/documents/the-music-of-the-national-anthem-21-may-1948-jnpkk"
+      }
+    ],
+    "listenUrl": "https://en.wikipedia.org/wiki/Jana_Gana_Mana",
+    "audio": {
+      "url": "assets/audio/in.mp3",
+      "title": "美国海军军乐队 · 器乐版",
+      "credit": "United States Navy Band / Wikimedia Commons",
+      "license": "Public domain（美国海军录音；详见来源页）",
+      "source": "https://commons.wikimedia.org/wiki/File:Jana_Gana_Mana_instrumental.ogg"
+    }
+  },
+  {
+    "id": "br",
+    "country": "巴西",
+    "english": "Brazil",
+    "region": "南美洲",
+    "flag": "🇧🇷",
+    "title": "巴西国歌",
+    "originalTitle": "Hino Nacional Brasileiro",
+    "adopted": "1890 年确认曲调／1922 年确定歌词",
+    "year": 1890,
+    "composer": "弗朗西斯科·曼努埃尔·达席尔瓦",
+    "lyricist": "若阿金·奥索里奥·杜克·埃斯特拉达",
+    "language": "葡萄牙语",
+    "theme": "历史的回声",
+    "summary": "旋律先于现行歌词走进人们的生活。共和国保留了旧曲，直到独立百年前夕，才正式确定今天唱出的文字。",
+    "storyTitle": "旋律等待了它的歌词",
+    "story": [
+      "达席尔瓦的旋律在 1831 年已广为人知，曾搭配不同歌词演唱。共和国成立后举行新国歌征选，最终却保留了这支熟悉的旧曲；1890 年的法令确认它为国歌，比赛获胜作品则成为《共和国宣告颂》。",
+      "今天听到的歌词来自杜克·埃斯特拉达，直到 1922 年 9 月 6 日、巴西独立百周年前夕才获正式确定。先有旋律，后有定稿的文字，两段相隔多年的创作史在同一首歌中会合。"
+    ],
+    "timeline": [
+      {
+        "year": "1831",
+        "event": "达席尔瓦的旋律广为传播"
+      },
+      {
+        "year": "1890",
+        "event": "共和国以法令确认保留原曲"
+      },
+      {
+        "year": "1922",
+        "event": "独立百周年前夕确定现行歌词"
+      }
+    ],
+    "sources": [
+      {
+        "title": "巴西国家图书馆 · 国歌日与历史",
+        "url": "https://bndigital.bn.gov.br/artigos/13-de-abril-dia-do-hino-nacional-brasileiro/"
+      },
+      {
+        "title": "巴西众议院 · 认识巴西国歌",
+        "url": "https://www.camara.leg.br/noticias/142861-saiba-mais-sobre-o-hino-nacional/"
+      }
+    ],
+    "listenUrl": "https://www.marinha.mil.br/ensino/hinos-e-cancoes",
+    "audio": {
+      "url": "assets/audio/br.mp3",
+      "title": "美国海军乐队 · 器乐版",
+      "credit": "United States Navy Band · Wikimedia Commons",
+      "license": "公有领域（美国联邦政府作品；Commons 标注）",
+      "source": "https://commons.wikimedia.org/wiki/File%3AHino_Nacional_Brasileiro_instrumental.ogg"
+    }
+  },
+  {
+    "id": "it",
+    "country": "意大利",
+    "english": "Italy",
+    "region": "欧洲",
+    "flag": "🇮🇹",
+    "title": "意大利人之歌",
+    "originalTitle": "Il Canto degli Italiani",
+    "adopted": "1946 暂用 · 2017 法律确认",
+    "year": 2017,
+    "composer": "米凯莱·诺瓦罗",
+    "lyricist": "戈弗雷多·马梅利",
+    "language": "意大利语",
+    "theme": "觉醒与独立",
+    "summary": "二十岁的诗人留下歌词，热情的作曲家赋予旋律。这首复兴运动中的歌曲，在共和国诞生后经历了漫长的暂用时期。",
+    "storyTitle": "一首“暂定”了七十多年的国歌",
+    "story": [
+      "1847 年，二十岁的马梅利写下《意大利人之歌》，诺瓦罗随后谱曲。它在热那亚公开唱响，并在意大利复兴运动中广泛传播，表达对当时尚未统一的意大利的共同期待。",
+      "1946 年共和国成立后，政府决定暂时采用这首歌作为国歌。熟悉的旋律此后一直用于国家场合，但直到 2017 年，法律才正式确认马梅利的歌词与诺瓦罗的原始乐谱为共和国国歌。"
+    ],
+    "timeline": [
+      {
+        "year": "1847",
+        "event": "马梅利作词，诺瓦罗谱曲"
+      },
+      {
+        "year": "1946",
+        "event": "共和国暂时采用为国歌"
+      },
+      {
+        "year": "2017",
+        "event": "第 181 号法律正式确认"
+      }
+    ],
+    "sources": [
+      {
+        "title": "意大利政府礼宾办公室 · 国歌",
+        "url": "https://presidenza.governo.it/ufficio_cerimoniale/cerimoniale/inno.html"
+      },
+      {
+        "title": "意大利总统府 · 国歌历史",
+        "url": "https://new.quirinale.it/page/inno_en"
+      }
+    ],
+    "listenUrl": "https://presidenza.governo.it/ufficio_cerimoniale/cerimoniale/inno.html",
+    "audio": {
+      "url": "assets/audio/it.mp3",
+      "title": "意大利人之歌 · 器乐版",
+      "credit": "Italian Navy Band / Wikimedia Commons",
+      "license": "公有领域；Wikimedia Commons 依据意大利国防部声明标注",
+      "source": "https://commons.wikimedia.org/wiki/File:Inno_di_Mameli_instrumental.ogg",
+      "remoteUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Inno_di_Mameli_instrumental.ogg"
+    }
+  },
+  {
+    "id": "kr",
+    "country": "韩国",
+    "english": "South Korea",
+    "region": "亚洲",
+    "flag": "🇰🇷",
+    "title": "爱国歌",
+    "originalTitle": "애국가 · Aegukga",
+    "adopted": "1948 年起用于政府正式活动",
+    "year": 1948,
+    "composer": "安益泰",
+    "lyricist": "作者归属未定",
+    "language": "韩语",
+    "theme": "觉醒与独立",
+    "summary": "这首歌曾借用《友谊地久天长》的旋律。安益泰另谱的新曲先在海外传播，1948 年后逐渐成为韩国熟悉的声音。",
+    "storyTitle": "曾用苏格兰民歌的旋律歌唱",
+    "story": [
+      "今天《爱国歌》的歌词在二十世纪初逐渐形成，最初却配着苏格兰民歌《友谊地久天长》的旋律演唱。留学海外的安益泰希望为它写出自己的曲调。",
+      "据韩国行政安全部介绍，安益泰于 1935 年创作《韩国幻想曲》，其终曲成为现行国歌旋律。这一版本先在海外使用；1948 年韩国政府成立后，它进入正式仪式和学校课本，逐步广为人知。"
+    ],
+    "timeline": [
+      {
+        "year": "20 世纪初",
+        "event": "歌词逐渐形成，早期借用苏格兰民歌曲调"
+      },
+      {
+        "year": "1935",
+        "event": "安益泰创作现行旋律"
+      },
+      {
+        "year": "1948",
+        "event": "现行版本开始用于政府正式活动"
+      }
+    ],
+    "sources": [
+      {
+        "title": "韩国行政安全部 · 国家象征：爱国歌",
+        "url": "https://www.mois.go.kr/eng/sub/a03/nationalSymbol_2/screen.do"
+      }
+    ],
+    "listenUrl": "https://www.mois.go.kr/eng/sub/a03/nationalSymbol_2/screen.do",
+    "audio": {
+      "url": "assets/audio/kr.mp3",
+      "title": "美国海军军乐队 · 器乐版",
+      "credit": "United States Navy Band / Wikimedia Commons",
+      "license": "Public domain（美国海军录音；详见来源页）",
+      "source": "https://commons.wikimedia.org/wiki/File:National_anthem_of_South_Korea,_performed_by_the_United_States_Navy_Band.wav"
+    }
+  },
+  {
+    "id": "au",
+    "country": "澳大利亚",
+    "english": "Australia",
+    "region": "大洋洲",
+    "flag": "🇦🇺",
+    "title": "前进，美丽的澳大利亚",
+    "originalTitle": "Advance Australia Fair",
+    "adopted": "1984 年正式宣布为国歌",
+    "year": 1984,
+    "composer": "彼得·多兹·麦考密克",
+    "lyricist": "彼得·多兹·麦考密克；现行歌词后经修订",
+    "language": "英语",
+    "theme": "共同的家园",
+    "summary": "一首 1878 年的歌曲经历征集、民意调查与反复选择，最终在 1984 年成为国歌；后来，一个词又让歌词发生改变。",
+    "storyTitle": "几次选择，一次措辞的改变",
+    "story": [
+      "麦考密克于 1878 年写下《前进，美丽的澳大利亚》。近一个世纪后，澳大利亚为新国歌举办征集，却没有选中参赛作品，转而让公众在已有歌曲中表达偏好。它在 1974 年采用、1976 年被替换后，于 1984 年正式确立。",
+      "国歌的文字也在继续变化。2021 年起，第二行把表示“年轻”的 young 改为表示“一体”的 one。这一处细微改动，使熟悉的旋律拥有了新的措辞。"
+    ],
+    "timeline": [
+      {
+        "year": "1878",
+        "event": "麦考密克创作原歌"
+      },
+      {
+        "year": "1984",
+        "event": "正式宣布现行曲调与修订歌词为国歌"
+      },
+      {
+        "year": "2021",
+        "event": "第二行歌词将 young 改为 one"
+      }
+    ],
+    "sources": [
+      {
+        "title": "澳大利亚总理与内阁部 · 澳大利亚国歌",
+        "url": "https://www.pmc.gov.au/honours-and-symbols/australian-national-symbols/australian-national-anthem"
+      }
+    ],
+    "listenUrl": "https://www.pmc.gov.au/resources/australian-national-anthem-recordings",
+    "audio": {
+      "url": "assets/audio/au.mp3",
+      "title": "美国海军军乐队 · 器乐版",
+      "credit": "United States Navy Band / Wikimedia Commons",
+      "license": "Public domain（美国海军录音；详见来源页）",
+      "source": "https://commons.wikimedia.org/wiki/File:U.S._Navy_Band,_Advance_Australia_Fair_(instrumental).ogg"
+    }
+  },
+  {
+    "id": "es",
+    "country": "西班牙",
+    "english": "Spain",
+    "region": "欧洲",
+    "flag": "🇪🇸",
+    "title": "皇家进行曲",
+    "originalTitle": "Marcha Real",
+    "adopted": "历史沿用 · 1997 规范现行版本",
+    "year": 1997,
+    "composer": "原曲作者不详",
+    "lyricist": "无官方歌词",
+    "language": "纯器乐，无官方歌词",
+    "theme": "历史的回声",
+    "summary": "当其他国歌以文字讲述国家，西班牙让旋律独自发声。这首源自军乐传统的进行曲，至今没有官方歌词。",
+    "storyTitle": "一首不需要开口唱的国歌",
+    "story": [
+      "《皇家进行曲》的前身是《掷弹兵进行曲》，1761 年的西班牙军乐手册已有收录，原作者不详。它在王室出席的公共仪式上演奏，逐渐获得“皇家进行曲”的名称。",
+      "现行国歌由 1997 年的皇家法令规范，设完整版与短版。它没有官方歌词，不能把民间或历史上尝试填入的词当作现行国歌内容。仪式上，人们听见的是军乐传统延续至今的纯器乐旋律。"
+    ],
+    "timeline": [
+      {
+        "year": "1761",
+        "event": "《掷弹兵进行曲》见于军乐手册"
+      },
+      {
+        "year": "1997",
+        "event": "皇家法令规范现行国歌及演奏版本"
+      }
+    ],
+    "sources": [
+      {
+        "title": "西班牙政府 · 国家象征与国歌",
+        "url": "https://www.lamoncloa.gob.es/espana/Paginas/constitucion.aspx"
+      },
+      {
+        "title": "西班牙政府 · 国歌历史资料",
+        "url": "https://www.lamoncloa.gob.es/Documents/855a-6b8e-dossierfelipevinuevo.pdf"
+      },
+      {
+        "title": "西班牙高等体育委员会 · 国歌录音",
+        "url": "https://www.csd.gob.es/es/csd/organizacion/himno-nacional"
+      },
+      {
+        "title": "西班牙官方公报 · 1997 年国歌法令",
+        "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1997-21605"
+      }
+    ],
+    "listenUrl": "https://www.csd.gob.es/es/csd/organizacion/himno-nacional",
+    "audio": {
+      "url": "assets/audio/es.mp3",
+      "title": "皇家进行曲 · 器乐版",
+      "credit": "United States Navy Band / Wikimedia Commons",
+      "license": "公有领域；美国海军公务录音",
+      "source": "https://commons.wikimedia.org/wiki/File:Marcha_Real-Royal_March_by_US_Navy_Band.ogg",
+      "remoteUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Marcha_Real-Royal_March_by_US_Navy_Band.ogg"
+    }
+  },
+  {
+    "id": "ca",
+    "country": "加拿大",
+    "english": "Canada",
+    "region": "北美洲",
+    "flag": "🇨🇦",
+    "title": "啊，加拿大",
+    "originalTitle": "O Canada / Ô Canada",
+    "adopted": "1980",
+    "year": 1980,
+    "composer": "卡利克萨·拉瓦莱",
+    "lyricist": "阿道夫·巴西尔·鲁蒂耶（法语）；罗伯特·斯坦利·威尔（英语版本基础）",
+    "language": "英语、法语",
+    "theme": "共同的家园",
+    "summary": "它最初为魁北克的节庆而写，后来拥有不同的英法语歌词。从第一次唱响到正式成为国歌，恰好走过一个世纪。",
+    "storyTitle": "一首旋律，两种语言，一百年旅程",
+    "story": [
+      "1880 年，《啊，加拿大》在魁北克市的圣让巴蒂斯特节庆中首次演唱，由拉瓦莱谱曲、鲁蒂耶写下法语歌词。随着歌曲向英语地区传播，出现了多种英语填词，威尔的 1908 年版本逐渐被广泛接受。",
+      "1980 年，歌曲正式成为加拿大国歌，距离首演整整一百年。法语歌词保留原貌，英语歌词则经历调整，包括 2018 年的性别中性修订。两种语言并非逐句互译，却共同承载对国家的认同。"
+    ],
+    "timeline": [
+      {
+        "year": "1880",
+        "event": "以法语在魁北克市首次演唱"
+      },
+      {
+        "year": "1980",
+        "event": "7 月 1 日正式成为国歌"
+      },
+      {
+        "year": "2018",
+        "event": "英语歌词作性别中性修订"
+      }
+    ],
+    "sources": [
+      {
+        "title": "加拿大文化遗产部 · 《啊，加拿大》的历史",
+        "url": "https://www.canada.ca/en/canadian-heritage/services/anthem-canada/history-o-canada.html"
+      },
+      {
+        "title": "加拿大文化遗产部 · 国歌与录音",
+        "url": "https://www.canada.ca/en/canadian-heritage/services/anthem-canada.html"
+      }
+    ],
+    "listenUrl": "https://www.canada.ca/en/canadian-heritage/services/anthem-canada.html",
+    "audio": {
+      "url": "assets/audio/ca.mp3",
+      "title": "啊，加拿大 · 英法双语版",
+      "credit": "Toronto Symphony Orchestra；Julie Nesrallah、Nathalie Paulin 演唱，Peter Oundjian 指挥",
+      "license": "官方允许礼仪、官方及非商业使用，须署名演奏者与艺术家",
+      "source": "https://www.canada.ca/en/canadian-heritage/services/anthem-canada.html",
+      "remoteUrl": "https://www.canada.ca/content/dam/pch/audios/services/anthems-canada/O-Canada-billingual.mp3"
+    }
+  },
+  {
+    "id": "ar",
+    "country": "阿根廷",
+    "english": "Argentina",
+    "region": "南美洲",
+    "flag": "🇦🇷",
+    "title": "阿根廷国歌",
+    "originalTitle": "Himno Nacional Argentino",
+    "adopted": "1813 年／1900 年确定演唱节选",
+    "year": 1813,
+    "composer": "布拉斯·帕雷拉（Blas Parera）",
+    "lyricist": "比森特·洛佩斯·伊·普拉内斯",
+    "language": "西班牙语",
+    "theme": "觉醒与独立",
+    "summary": "它起初叫《爱国进行曲》，如今的演唱篇幅只是原作的一部分。歌名、配器和段落，都留下了时代修改的痕迹。",
+    "storyTitle": "一首不断缩短的爱国进行曲",
+    "story": [
+      "1812 年，洛佩斯·伊·普拉内斯观看戏剧时受到音乐启发，动笔写下诗句。次年，制宪会议批准了由他作词、帕雷拉作曲的《爱国进行曲》；1847 年的出版物开始使用《阿根廷国歌》这一名称。",
+      "1860 年，埃斯纳奥拉丰富了配器与和声。1900 年的法令又规定，正式场合只唱原作开头、结尾的部分诗节及副歌。球场上熟悉的歌声，因此是历史长篇中被保留下来的片段。"
+    ],
+    "timeline": [
+      {
+        "year": "1813",
+        "event": "制宪会议批准《爱国进行曲》"
+      },
+      {
+        "year": "1860",
+        "event": "埃斯纳奥拉修订配器与和声"
+      },
+      {
+        "year": "1900",
+        "event": "规定正式演唱的节选段落"
+      }
+    ],
+    "sources": [
+      {
+        "title": "阿根廷政府 · 国歌历史、乐谱与录音",
+        "url": "https://www.argentina.gob.ar/pais/simbolos/himno"
+      }
+    ],
+    "listenUrl": "https://www.argentina.gob.ar/pais/simbolos/himno",
+    "audio": {
+      "url": "assets/audio/ar.mp3",
+      "title": "美国海军乐队 · 器乐版",
+      "credit": "United States Navy Band · Wikimedia Commons",
+      "license": "公有领域（美国联邦政府作品；Commons 标注）",
+      "source": "https://commons.wikimedia.org/wiki/File%3AHimno_Nacional_Argentino_instrumental.ogg"
+    }
+  },
+  {
+    "id": "sg",
+    "country": "新加坡",
+    "english": "Singapore",
+    "region": "亚洲",
+    "flag": "🇸🇬",
+    "title": "前进吧，新加坡",
+    "originalTitle": "Majulah Singapura",
+    "adopted": "1959 年邦歌；1965 年独立后成为国歌",
+    "year": 1965,
+    "composer": "祖比尔·赛义德",
+    "lyricist": "祖比尔·赛义德",
+    "language": "马来语",
+    "theme": "共同的家园",
+    "summary": "它最初为一座剧院的重新开放而写。经过缩短和修改，这首市议会歌曲成为自治邦的象征，后来随国家一起走向独立。",
+    "storyTitle": "从剧院重开，到国家诞生",
+    "story": [
+      "1958 年，为纪念维多利亚剧院修缮后重新开放，祖比尔·赛义德写下市议会歌曲《前进吧，新加坡》。他希望歌词简明，让不同族群的人都容易理解和记住。",
+      "新加坡于 1959 年取得自治地位时，这首歌经缩短和修改成为邦歌，与其他新象征一起亮相。1965 年独立后，它成为国歌。2001 年的新编配又降低了调性，让更多人能够舒适地齐声歌唱。"
+    ],
+    "timeline": [
+      {
+        "year": "1958",
+        "event": "为维多利亚剧院重新开放创作"
+      },
+      {
+        "year": "1959 / 1965",
+        "event": "先成为邦歌，独立后成为国歌"
+      },
+      {
+        "year": "2001",
+        "event": "推出降低调性的新编配"
+      }
+    ],
+    "sources": [
+      {
+        "title": "新加坡国家档案馆 · 一首国歌的诞生",
+        "url": "https://corporate.nas.gov.sg/discover-archives/media/majulah-singapura/"
+      },
+      {
+        "title": "新加坡文化、社区及青年部 · 国家象征",
+        "url": "https://www.mccy.gov.sg/sectors/resilience-and-engagement/national-identity-and-symbols/"
+      }
+    ],
+    "listenUrl": "https://www.youtube.com/watch?v=UwMnhs1-VtM",
+    "audio": {
+      "url": "assets/audio/sg.mp3",
+      "title": "美国海军军乐队 · 器乐版",
+      "credit": "United States Navy Band / Wikimedia Commons",
+      "license": "Public domain（美国海军录音；详见来源页）",
+      "source": "https://commons.wikimedia.org/wiki/File:Majulah_Singapura.ogg"
+    }
+  },
+  {
+    "id": "nl",
+    "country": "荷兰",
+    "english": "Netherlands",
+    "region": "欧洲",
+    "flag": "🇳🇱",
+    "title": "威廉颂",
+    "originalTitle": "Het Wilhelmus",
+    "adopted": "1932",
+    "year": 1932,
+    "composer": "原曲作者不详；现行旋律源于瓦莱里乌斯 1626 年曲集",
+    "lyricist": "作者尚有争议，传统上归于菲利普斯·范·马尔尼克斯",
+    "language": "荷兰语",
+    "theme": "历史的回声",
+    "summary": "十五节歌词藏着一个名字，十六世纪的旋律跨越数百年。《威廉颂》直到 1932 年，才正式成为荷兰国歌。",
+    "storyTitle": "藏在十五节歌词里的名字",
+    "story": [
+      "《威廉颂》与十六世纪奥兰治的威廉联系紧密。十五节歌词的首字母连起来，拼出威廉·范·拿骚的名字。歌词传统上归于马尔尼克斯，但作者身份并无定论。",
+      "旋律可追溯至 1568 年法国沙特尔围城时期，今日唱法来自瓦莱里乌斯 1626 年的曲集。这首古老的歌到 1932 年才正式成为国歌；实际演唱通常选第一节，有时再加第六节。"
+    ],
+    "timeline": [
+      {
+        "year": "1568",
+        "event": "旋律源头与法国沙特尔围城有关"
+      },
+      {
+        "year": "1626",
+        "event": "今日旋律见于瓦莱里乌斯的曲集"
+      },
+      {
+        "year": "1932",
+        "event": "正式成为荷兰国歌"
+      }
+    ],
+    "sources": [
+      {
+        "title": "荷兰王室 · 国歌",
+        "url": "https://www.royal-house.nl/topics/monarchy/national-anthem"
+      },
+      {
+        "title": "荷兰王室 · 旋律、歌词与演唱惯例",
+        "url": "https://www.royal-house.nl/topics/monarchy/national-anthem/music-lyrics-and-customs"
+      }
+    ],
+    "listenUrl": "https://commons.wikimedia.org/wiki/File:United_States_Navy_Band_-_Het_Wilhelmus_(tempo_corrected).ogg",
+    "audio": {
+      "url": "assets/audio/nl.mp3",
+      "title": "威廉颂 · 器乐版",
+      "credit": "United States Navy Band；AKAKIOS 调整速度 / Wikimedia Commons",
+      "license": "公有领域；美国海军公务录音",
+      "source": "https://commons.wikimedia.org/wiki/File:United_States_Navy_Band_-_Het_Wilhelmus_(tempo_corrected).ogg",
+      "remoteUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/United_States_Navy_Band_-_Het_Wilhelmus_%28tempo_corrected%29.ogg"
+    }
+  },
+  {
+    "id": "nz",
+    "country": "新西兰",
+    "english": "New Zealand",
+    "region": "大洋洲",
+    "flag": "🇳🇿",
+    "title": "天佑新西兰",
+    "originalTitle": "God Defend New Zealand · Aotearoa",
+    "adopted": "1977 年；与《天佑国王》地位平等",
+    "year": 1977,
+    "composer": "约翰·约瑟夫·伍兹",
+    "lyricist": "托马斯·布拉肯；毛利语译词：托马斯·亨利·史密斯",
+    "language": "英语、毛利语",
+    "theme": "共同的家园",
+    "summary": "一位教师为报纸征曲写下获奖旋律；一个世纪后，公众请愿推动它取得国歌地位，与另一首国歌在新西兰并存。",
+    "storyTitle": "一场征曲，一份千人请愿",
+    "story": [
+      "1876 年，一家报纸为布拉肯的诗征集曲谱，收到十二份作品。教师伍兹的旋律获选，并于当年圣诞节在但尼丁首次演出。两年后，史密斯应请求完成毛利语译词。",
+      "1976 年，7750 人签署请愿书，要求这首早已广为传唱的歌曲成为国歌。次年，它获得国歌地位，与当时的《天佑女王》平等。今天，新西兰的两首国歌是《天佑新西兰》和《天佑国王》。"
+    ],
+    "timeline": [
+      {
+        "year": "1876",
+        "event": "征曲获选，在但尼丁首次公开演出"
+      },
+      {
+        "year": "1878",
+        "event": "完成毛利语译词"
+      },
+      {
+        "year": "1977",
+        "event": "成为地位平等的两首国歌之一"
+      }
+    ],
+    "sources": [
+      {
+        "title": "新西兰文化与遗产部 · 天佑新西兰",
+        "url": "https://www.mch.govt.nz/our-work/flags-anthems-and-emblems/national-anthems/god-defend-new-zealand-aotearoa"
+      },
+      {
+        "title": "新西兰文化与遗产部 · 天佑国王",
+        "url": "https://www.mch.govt.nz/our-work/flags-anthems-and-emblems/national-anthems/god-save-king-anthem"
+      }
+    ],
+    "listenUrl": "https://www.mch.govt.nz/our-work/flags-anthems-and-emblems/national-anthems/god-defend-new-zealand-aotearoa",
+    "audio": {
+      "url": "assets/audio/nz.mp3",
+      "title": "美国海军军乐队 · 器乐版",
+      "credit": "United States Navy Band / Wikimedia Commons",
+      "license": "Public domain（美国海军录音；详见来源页）",
+      "source": "https://commons.wikimedia.org/wiki/File:New_Zealand_national_anthem,_performed_by_the_United_States_Navy_Band.wav"
+    }
+  },
+  {
+    "id": "id",
+    "country": "印度尼西亚",
+    "english": "Indonesia",
+    "region": "亚洲",
+    "flag": "🇮🇩",
+    "title": "伟大的印度尼西亚",
+    "originalTitle": "Indonesia Raya",
+    "adopted": "1945 年独立时采用",
+    "year": 1945,
+    "composer": "瓦格·鲁道夫·苏普拉特曼",
+    "lyricist": "瓦格·鲁道夫·苏普拉特曼",
+    "language": "印度尼西亚语",
+    "theme": "觉醒与独立",
+    "summary": "1928 年青年大会上的一把小提琴，让一首新歌进入独立运动；创作者离世之后，它终于在独立的国家中成为国歌。",
+    "storyTitle": "从青年大会传出的琴声",
+    "story": [
+      "1928 年，记者兼音乐家苏普拉特曼带着自己的作品来到第二次青年大会。荷兰殖民当局的监视让组织者有所顾虑，最终他用小提琴演奏了这段旋律，使它与青年运动联系起来。",
+      "《伟大的印度尼西亚》随后传播，并遭遇殖民当局禁令。苏普拉特曼于 1938 年去世，未能看到 1945 年独立宣言发表。歌曲成为国歌时，距离那场青年大会已经过去十七年。"
+    ],
+    "timeline": [
+      {
+        "year": "1928",
+        "event": "在第二次青年大会上演奏"
+      },
+      {
+        "year": "1938",
+        "event": "词曲作者苏普拉特曼去世"
+      },
+      {
+        "year": "1945",
+        "event": "独立后成为国歌"
+      }
+    ],
+    "sources": [
+      {
+        "title": "印尼青年誓言博物馆 · 从普通歌曲到被禁止的歌曲",
+        "url": "https://muspada.kemenbud.go.id/indonesia-raya-dari-lagu-biasa-menjadi-berbahaya/"
+      },
+      {
+        "title": "印尼教育部门文献 · Kokikata 2012",
+        "url": "https://repositori.kemendikdasmen.go.id/4226/1/Kokikata%202%2C%202012.pdf"
+      }
+    ],
+    "listenUrl": "https://en.wikipedia.org/wiki/Indonesia_Raya",
+    "audio": {
+      "url": "assets/audio/id.mp3",
+      "title": "美国海军军乐队 · 器乐版",
+      "credit": "United States Navy Band / Wikimedia Commons",
+      "license": "Public domain（美国海军录音；详见来源页）",
+      "source": "https://commons.wikimedia.org/wiki/File:Indonesia_Raya_instrumental.ogg"
+    }
+  },
+  {
+    "id": "mx",
+    "country": "墨西哥",
+    "english": "Mexico",
+    "region": "北美洲",
+    "flag": "🇲🇽",
+    "title": "墨西哥国歌",
+    "originalTitle": "Himno Nacional Mexicano",
+    "adopted": "1854 年首演／1943 年确立官方版本",
+    "year": 1943,
+    "composer": "海梅·努诺（Jaime Nunó）",
+    "lyricist": "弗朗西斯科·冈萨雷斯·博卡内格拉",
+    "language": "西班牙语",
+    "theme": "觉醒与独立",
+    "summary": "一场征词、一场征曲，让诗人与音乐家的作品相遇。1854 年响起的旋律，直到 1943 年才确立官方版本。",
+    "storyTitle": "两场比赛，谱成一首国歌",
+    "story": [
+      "1853 至 1854 年，墨西哥先后举办歌词与曲谱征选。博卡内格拉的诗与努诺的旋律分别胜出，并在 1854 年 9 月于剧院首次演出。它的进行曲节奏与保卫家园的主题，带着那个时代的历史记忆。",
+      "作品流传近九十年后，政府于 1943 年确立官方版本。因此，1854 年是创作与首演的节点，1943 年则是官方规范的重要节点：熟悉一首国歌，也是在分辨它的几次诞生。"
+    ],
+    "timeline": [
+      {
+        "year": "1853",
+        "event": "启动歌词征选，博卡内格拉写成歌词"
+      },
+      {
+        "year": "1854",
+        "event": "努诺的曲谱入选，国歌首次公演"
+      },
+      {
+        "year": "1943",
+        "event": "总统法令确立官方版本"
+      }
+    ],
+    "sources": [
+      {
+        "title": "墨西哥国家档案馆 · 国歌的形成",
+        "url": "https://www.gob.mx/agn/articulos/99777"
+      },
+      {
+        "title": "墨西哥内政部 · 1943 年国歌法令纪念",
+        "url": "https://www.gob.mx/segob/es/articulos/76-aniversario-de-la-promulgacion-del-decreto-por-el-que-se-establece-el-himno-nacional-mexicano"
+      }
+    ],
+    "listenUrl": "https://www.gob.mx/defensa/acciones-y-programas/himnos-y-marchas-militares",
+    "audio": {
+      "url": "assets/audio/mx.mp3",
+      "title": "美国海军乐队 · 器乐版",
+      "credit": "United States Navy Band · Wikimedia Commons",
+      "license": "公有领域（美国联邦政府作品；Commons 标注）",
+      "source": "https://commons.wikimedia.org/wiki/File%3AHimno_Nacional_Mexicano_instrumental.ogg"
+    }
+  },
+  {
+    "id": "ke",
+    "country": "肯尼亚",
+    "english": "Kenya",
+    "region": "非洲",
+    "flag": "🇰🇪",
+    "title": "啊，上帝，我们的力量",
+    "originalTitle": "Ee Mungu Nguvu Yetu",
+    "adopted": "1963 年",
+    "year": 1963,
+    "composer": "五人国歌委员会（改编自波科莫族传统曲调）",
+    "lyricist": "格雷厄姆·希斯洛普等五人委员会",
+    "language": "斯瓦希里语／英语",
+    "theme": "共同的家园",
+    "summary": "它的旋律源自波科莫族母亲唱给孩子的传统歌曲。独立前的五人委员会，把家庭里的歌声带到了国家庆典。",
+    "storyTitle": "从母亲的歌，到一个国家的歌",
+    "story": [
+      "肯尼亚独立前，政府委托五位音乐工作者筹备国歌。他们比较各地曲调，既希望保留本土音乐的语汇，也要让旋律适合庄重的公共场合与军乐队演奏。",
+      "最终选中的素材来自波科莫族，是母亲唱给孩子的传统歌曲。委员会将其改编为国歌，并配上关于团结、正义与和平的词句。1963 年独立之际，这段原本亲近生活的旋律有了新的公共身份。"
+    ],
+    "timeline": [
+      {
+        "year": "1963",
+        "event": "五人委员会以波科莫族曲调编写国歌"
+      },
+      {
+        "year": "1963",
+        "event": "肯尼亚独立，国歌正式启用"
+      }
+    ],
+    "sources": [
+      {
+        "title": "肯尼亚文化主管部门 · 国歌的起源",
+        "url": "https://migecah.go.ke/node/294"
+      },
+      {
+        "title": "肯尼亚政府 · 国家形象指南",
+        "url": "https://trade.go.ke/sites/default/files/Guidelines/GoK%20Branding%20Guidelines.pdf"
+      },
+      {
+        "title": "瑞士联邦档案馆藏 · 肯尼亚独立庆典节目册",
+        "url": "https://www.bar.admin.ch/dam/bar/de/dokumente/archivalien/unabhaengigkeitsfeiernkeniaprogrammheft.pdf.download.pdf/unabhaengigkeitsfeiernkeniaprogrammheft.pdf"
+      }
+    ],
+    "listenUrl": "https://commons.wikimedia.org/wiki/File:National_anthem_of_Kenya,_performed_by_the_United_States_Navy_Band.wav",
+    "audio": {
+      "url": "assets/audio/ke.mp3",
+      "title": "美国海军乐队 · 器乐版",
+      "credit": "United States Navy Band · Wikimedia Commons",
+      "license": "公有领域（美国联邦政府作品；Commons 标注）",
+      "source": "https://commons.wikimedia.org/wiki/File%3ANational_anthem_of_Kenya%2C_performed_by_the_United_States_Navy_Band.flac"
+    }
+  },
+  {
+    "id": "cl",
+    "country": "智利",
+    "english": "Chile",
+    "region": "南美洲",
+    "flag": "🇨🇱",
+    "title": "智利国歌",
+    "originalTitle": "Himno Nacional de Chile",
+    "adopted": "1828 年采用现曲／1847 年采用现词",
+    "year": 1847,
+    "composer": "拉蒙·卡尔尼塞尔（Ramón Carnicer）",
+    "lyricist": "欧塞维奥·利略；副歌：贝尔纳多·德·贝拉",
+    "language": "西班牙语",
+    "theme": "历史的回声",
+    "summary": "一位流亡英国的西班牙作曲家，为智利写下旋律。后来歌词更新，却留下旧版副歌，让两个年代在歌中相逢。",
+    "storyTitle": "新歌词里，留着旧副歌",
+    "story": [
+      "智利现行国歌的旋律出自西班牙作曲家卡尔尼塞尔。他因自由主义思想流亡英国期间受托写作，这支新曲于 1828 年在智利首演，起初搭配的仍是旧版歌词。",
+      "1847 年，政府请年轻诗人利略重新填词，替换旧词中反西班牙的内容，却保留了贝尔纳多·德·贝拉所写的副歌。旋律、诗节和副歌来自不同阶段，记录着独立后的国家如何重新讲述自己。"
+    ],
+    "timeline": [
+      {
+        "year": "1819",
+        "event": "贝尔纳多·德·贝拉写作早期国歌词句"
+      },
+      {
+        "year": "1828",
+        "event": "卡尔尼塞尔创作的现行旋律首演"
+      },
+      {
+        "year": "1847",
+        "event": "利略填入新词，保留原副歌"
+      }
+    ],
+    "sources": [
+      {
+        "title": "智利外交部 · 国家象征",
+        "url": "https://www.minrel.gob.cl/ceremonial-y-protocolo/emblemas-nacionales"
+      },
+      {
+        "title": "智利国家图书馆 · 早期国歌",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-94806.html"
+      }
+    ],
+    "listenUrl": "https://commons.wikimedia.org/wiki/File:United_States_Navy_Band_-_National_Anthem_of_Chile.ogg",
+    "audio": {
+      "url": "assets/audio/cl.mp3",
+      "title": "美国海军乐队 · 器乐版",
+      "credit": "United States Navy Band · Wikimedia Commons",
+      "license": "公有领域（美国联邦政府作品；Commons 标注）",
+      "source": "https://commons.wikimedia.org/wiki/File%3AUnited_States_Navy_Band_-_National_Anthem_of_Chile.ogg"
+    }
+  },
+  {
+    "id": "eg",
+    "country": "埃及",
+    "english": "Egypt",
+    "region": "非洲",
+    "flag": "🇪🇬",
+    "title": "祖国，祖国，祖国",
+    "originalTitle": "بلادي بلادي بلادي · Bilady, Bilady, Bilady",
+    "adopted": "1979 年",
+    "year": 1979,
+    "composer": "赛义德·达尔维什；后经穆罕默德·阿卜杜勒·瓦哈卜改编",
+    "lyricist": "穆罕默德·尤尼斯·卡迪",
+    "language": "阿拉伯语",
+    "theme": "觉醒与独立",
+    "summary": "歌词从一次爱国演说汲取灵感，旋律诞生于二十世纪初的民族运动。数十年后，它以新的编配成为埃及国歌。",
+    "storyTitle": "一场演说，留下长久的回响",
+    "story": [
+      "按埃及总统府的记述，卡迪从民族主义领袖穆斯塔法·卡米勒 1907 年的演说中汲取灵感，于 1923 年写下歌词，达尔维什谱曲，庆祝萨阿德·扎格卢勒结束流亡归来。",
+      "歌曲并非写成时就成为国歌。1979 年，总统令正式采用《祖国，祖国》，并由音乐家瓦哈卜重新编配。1920 年代的爱国情感，就这样经由新的音乐呈现，进入后来的国家仪式。"
+    ],
+    "timeline": [
+      {
+        "year": "1907",
+        "event": "卡米勒的演说成为歌词的灵感来源"
+      },
+      {
+        "year": "1923",
+        "event": "总统府记述的词曲创作年份"
+      },
+      {
+        "year": "1979",
+        "event": "总统令采用该曲为国歌，并重新编配"
+      }
+    ],
+    "sources": [
+      {
+        "title": "埃及总统府 ·《祖国，祖国》的历史",
+        "url": "https://www.presidency.eg/en/مصر/معلومات-أساسية/النشيد-الوطنى/نشيد-بلادي-بلادي/"
+      },
+      {
+        "title": "埃及驻美大使馆 · 国家概况与国歌",
+        "url": "https://egyptembassy.net/egypt-today/fast-facts/"
+      }
+    ],
+    "listenUrl": "https://egyptembassy.net/egypt-today/fast-facts/",
+    "audio": {
+      "url": "assets/audio/eg.mp3",
+      "title": "美国海军乐队 · 器乐版",
+      "credit": "United States Navy Band · Wikimedia Commons",
+      "license": "公有领域（美国联邦政府作品；Commons 标注）",
+      "source": "https://commons.wikimedia.org/wiki/File%3ABilady%2C_Bilady%2C_Bilady.ogg"
+    }
+  },
+  {
+    "id": "ng",
+    "country": "尼日利亚",
+    "english": "Nigeria",
+    "region": "非洲",
+    "flag": "🇳🇬",
+    "title": "尼日利亚，我们向你致敬",
+    "originalTitle": "Nigeria, We Hail Thee",
+    "adopted": "1960 年首次采用／2024 年恢复",
+    "year": 2024,
+    "composer": "弗朗西丝·本达（Frances Benda）",
+    "lyricist": "莉莲·琼·威廉斯（Lillian Jean Williams）",
+    "language": "英语",
+    "theme": "历史的回声",
+    "summary": "这首歌在 1960 年迎来独立，1978 年被替换，又在 2024 年重新成为国歌。一段旧旋律，重新进入当下。",
+    "storyTitle": "离开四十六年，再次响起",
+    "story": [
+      "《尼日利亚，我们向你致敬》在 1960 年国家独立时成为国歌，由威廉斯作词、本达作曲。1978 年，它被《起来吧，同胞们》取代；两首歌分别陪伴了不同世代的公共生活。",
+      "2024 年 5 月 29 日，总统签署法案，恢复使用最初的国歌。这次更换也引发公众对程序与国家认同的讨论。理解今天的尼日利亚国歌，需要知道它既是一首旧作，也经历了一次最近的回归。"
+    ],
+    "timeline": [
+      {
+        "year": "1960",
+        "event": "独立时首次成为国歌"
+      },
+      {
+        "year": "1978",
+        "event": "被《起来吧，同胞们》替换"
+      },
+      {
+        "year": "2024",
+        "event": "5 月 29 日恢复为现行国歌"
+      }
+    ],
+    "sources": [
+      {
+        "title": "尼日利亚旅游发展局 · 现行国歌词曲作者",
+        "url": "https://www.ntda.gov.ng/media.assets.php"
+      },
+      {
+        "title": "美联社 · 2024 年恢复旧国歌的报道",
+        "url": "https://apnews.com/article/6baee249c05b22d506873d42d9eebdec"
+      },
+      {
+        "title": "尼日利亚驻澳大利亚高级专员公署 · 现行国歌",
+        "url": "https://canberra.foreignaffairs.gov.ng/about-nigeria.html"
+      }
+    ],
+    "listenUrl": "https://www.youtube.com/watch?v=IHuJFJCdQLc"
+  }
+]
